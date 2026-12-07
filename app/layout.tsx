@@ -1,4 +1,5 @@
 import type { Metadata, Viewport } from 'next';
+import { content } from '@/data/content';
 import './globals.css';
 
 export const viewport: Viewport = {
@@ -7,35 +8,25 @@ export const viewport: Viewport = {
   initialScale: 1,
 };
 
+const { seo } = content;
+
 export const metadata: Metadata = {
-  title: 'Sana Liaqat | Product Manager — FinTech, SaaS & Marketplace Products',
-  description:
-    'Product Manager with 7+ years across FinTech, eCommerce, SaaS and PropTech. Explore product case studies spanning discovery, payments, platform integrations, marketplaces, automation and analytics.',
-  keywords: [
-    'Product Manager',
-    'Technical Product Manager',
-    'FinTech Product Manager',
-    'SaaS Product Manager',
-    'eCommerce Product Manager',
-    'Marketplace Product Manager',
-    'Product Portfolio',
-    'Sana Liaqat',
-  ],
-  authors: [{ name: 'Sana Liaqat' }],
-  creator: 'Sana Liaqat',
+  title: seo.title,
+  description: seo.description,
+  keywords: seo.keywords,
+  authors: [{ name: seo.person.name }],
+  creator: seo.person.name,
   openGraph: {
-    title: 'Sana Liaqat | Product Manager — FinTech, SaaS & Marketplace Products',
-    description:
-      'Product Manager with 7+ years across FinTech, eCommerce, SaaS and PropTech. Explore product case studies spanning discovery, payments, platform integrations, marketplaces, automation and analytics.',
+    title: seo.title,
+    description: seo.description,
     type: 'website',
     locale: 'en_US',
-    siteName: 'Sana Liaqat Portfolio',
+    siteName: seo.siteName,
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Sana Liaqat | Product Manager — FinTech, SaaS & Marketplace Products',
-    description:
-      'Product Manager with 7+ years across FinTech, eCommerce, SaaS and PropTech. Explore product case studies spanning discovery, payments, platform integrations, marketplaces, automation and analytics.',
+    title: seo.title,
+    description: seo.description,
   },
 };
 
@@ -47,24 +38,12 @@ export default function RootLayout({
   const jsonLd = {
     '@context': 'https://schema.org',
     '@type': 'Person',
-    name: 'Sana Liaqat',
-    jobTitle: 'Product Manager',
-    email: 'mailto:sannayamughal9@gmail.com',
-    sameAs: ['https://www.linkedin.com/in/sanaliaqatpage/'],
-    description:
-      'Product Manager with 7+ years across FinTech, eCommerce, SaaS and PropTech, combining product thinking with deep experience in payments, APIs, marketplace operations and cross-functional delivery.',
-    knowsAbout: [
-      'Product Management',
-      'Technical Product Management',
-      'FinTech',
-      'Payments & Orchestration',
-      'Marketplaces',
-      'API & SDK Integrations',
-      'Workflow Automation',
-      'Product Analytics',
-      'Quality Assurance',
-      'AI Product Development',
-    ],
+    name: seo.person.name,
+    jobTitle: seo.person.jobTitle,
+    email: `mailto:${seo.person.email}`,
+    sameAs: [seo.person.linkedInUrl],
+    description: seo.description,
+    knowsAbout: seo.person.knowsAbout,
   };
 
   return (

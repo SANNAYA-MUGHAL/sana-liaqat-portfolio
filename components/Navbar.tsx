@@ -1,15 +1,16 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
-import { Menu, X, ArrowUpRight, FileText } from 'lucide-react';
+import Link from 'next/link';
+import { usePathname } from 'next/navigation';
+import { Menu, X, ArrowUpRight } from 'lucide-react';
+import { content } from '@/data/content';
 
-interface NavbarProps {
-  onOpenResumeModal?: () => void;
-}
-
-export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
+export const Navbar: React.FC = () => {
   const [isScrolled, setIsScrolled] = useState(false);
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
+  const pathname = usePathname();
+  const { navigation } = content;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -19,84 +20,78 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
     return () => window.removeEventListener('scroll', handleScroll);
   }, []);
 
-  // Concise navigation items as requested
-  const navLinks = [
-    { label: 'Home', href: '#' },
-    { label: 'Work', href: '#case-studies' },
-    { label: 'Capabilities', href: '#capabilities' },
-    { label: 'Experience', href: '#experience' },
-    { label: 'About', href: '#about' },
-    { label: 'Contact', href: '#contact' },
-  ];
+  const isActive = (href: string) => {
+    if (href === '/') return pathname === '/';
+    if (href.startsWith('/#')) return false;
+    return pathname === href || pathname.startsWith(`${href}/`);
+  };
 
   return (
     <header
       className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
         isScrolled
-          ? 'bg-white/90 backdrop-blur-md border-b border-[#E1E5EE] shadow-[0_4px_20px_rgba(23,32,51,0.04)]'
-          : 'bg-transparent border-b border-transparent'
+          ? 'bg-white/95 backdrop-blur-md border-b border-[#E1E5EE] shadow-[0_4px_20px_rgba(23,32,51,0.04)]'
+          : 'bg-[#F7F8FC]/85 backdrop-blur-sm border-b border-transparent'
       }`}
     >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16 sm:h-20">
           {/* Brand */}
-          <a
-            href="#"
+          <Link
+            href="/"
             className="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-[#6C5CE7] rounded-lg p-1"
           >
             <div className="w-9 h-9 rounded-lg bg-gradient-to-br from-[#6C5CE7] to-[#8B7CF6] flex items-center justify-center font-bold text-white text-sm shadow-sm shadow-[#6C5CE7]/30 group-hover:scale-105 transition-transform">
-              SL
+              {navigation.brandInitials}
             </div>
             <div className="flex flex-col">
               <span className="font-bold text-[#172033] text-sm tracking-tight group-hover:text-[#6C5CE7] transition-colors">
-                Sana Liaqat
+                {navigation.brandName}
               </span>
               <span className="text-[11px] text-[#5F687A] font-mono">
-                Product Manager
+                {navigation.brandSubtitle}
               </span>
             </div>
-          </a>
+          </Link>
 
           {/* Desktop Navigation */}
-          <nav className="hidden lg:flex items-center gap-1 xl:gap-2">
-            {navLinks.map((link) => (
-              <a
-                key={link.label}
-                href={link.href}
-                className="text-xs xl:text-sm font-semibold text-[#5F687A] hover:text-[#6C5CE7] px-3.5 py-1.5 rounded-md hover:bg-[#EEEBFF] transition-colors"
-              >
-                {link.label}
-              </a>
-            ))}
+          <nav aria-label="Primary" className="hidden lg:flex items-center gap-1 xl:gap-2">
+            {navigation.links.map((link) => {
+              const active = isActive(link.href);
+              return (
+                <Link
+                  key={link.label}
+                  href={link.href}
+                  className={`text-xs xl:text-sm font-semibold px-3.5 py-1.5 rounded-md transition-colors ${
+                    active
+                      ? 'text-[#6C5CE7] bg-[#EEEBFF]'
+                      : 'text-[#5F687A] hover:text-[#6C5CE7] hover:bg-[#EEEBFF]'
+                  }`}
+                >
+                  {link.label}
+                </Link>
+              );
+            })}
           </nav>
 
-          {/* Actions */}
+          {/* Primary Action */}
           <div className="hidden sm:flex items-center gap-3">
-            <button
-              onClick={onOpenResumeModal || (() => {
-                const el = document.getElementById('resume');
-                el?.scrollIntoView({ behavior: 'smooth' });
-              })}
-              className="inline-flex items-center gap-1.5 text-xs font-semibold text-[#172033] hover:text-[#6C5CE7] bg-white hover:bg-[#F0F2FA] border border-[#E1E5EE] px-3.5 py-2 rounded-lg transition-all shadow-sm"
-            >
-              <FileText className="w-3.5 h-3.5 text-[#6C5CE7]" />
-              <span>Download Resume</span>
-            </button>
-            <a
-              href="#case-studies"
+            <Link
+              href={navigation.cta.href}
               className="inline-flex items-center gap-1.5 text-xs font-semibold text-white bg-[#6C5CE7] hover:bg-[#5B4BD5] shadow-sm shadow-[#6C5CE7]/30 px-4 py-2 rounded-lg transition-all hover:shadow-[#6C5CE7]/40 hover:-translate-y-0.5"
             >
-              <span>View Product Work</span>
+              <span>{navigation.cta.label}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
+            </Link>
           </div>
 
           {/* Mobile menu button */}
           <div className="flex sm:hidden items-center gap-2">
             <button
               onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-              className="p-2 rounded-lg text-[#172033] hover:bg-[#F0F2FA] focus:outline-none"
+              className="p-2 rounded-lg text-[#172033] hover:bg-[#F0F2FA] focus:outline-none focus:ring-2 focus:ring-[#6C5CE7]"
               aria-label="Toggle navigation menu"
+              aria-expanded={mobileMenuOpen}
             >
               {mobileMenuOpen ? <X className="w-5 h-5" /> : <Menu className="w-5 h-5" />}
             </button>
@@ -106,37 +101,33 @@ export const Navbar: React.FC<NavbarProps> = ({ onOpenResumeModal }) => {
 
       {/* Mobile menu dropdown */}
       {mobileMenuOpen && (
-        <div className="sm:hidden border-b border-[#E1E5EE] bg-white px-4 pt-3 pb-6 space-y-2 shadow-xl animate-in slide-in-from-top-2">
-          {navLinks.map((link) => (
-            <a
-              key={link.label}
-              href={link.href}
-              onClick={() => setMobileMenuOpen(false)}
-              className="block text-sm font-semibold text-[#172033] hover:text-[#6C5CE7] hover:bg-[#EEEBFF] px-3 py-2 rounded-md transition-colors"
-            >
-              {link.label}
-            </a>
-          ))}
-          <div className="pt-3 border-t border-[#E1E5EE] flex flex-col gap-2">
-            <button
-              onClick={() => {
-                setMobileMenuOpen(false);
-                if (onOpenResumeModal) onOpenResumeModal();
-                else document.getElementById('resume')?.scrollIntoView({ behavior: 'smooth' });
-              }}
-              className="w-full flex items-center justify-center gap-2 text-xs font-semibold text-[#172033] bg-white border border-[#E1E5EE] py-2.5 rounded-lg shadow-sm"
-            >
-              <FileText className="w-3.5 h-3.5 text-[#6C5CE7]" />
-              <span>Download Resume</span>
-            </button>
-            <a
-              href="#case-studies"
+        <div className="sm:hidden border-b border-[#E1E5EE] bg-white px-4 pt-3 pb-6 space-y-2 shadow-xl">
+          {navigation.links.map((link) => {
+            const active = isActive(link.href);
+            return (
+              <Link
+                key={link.label}
+                href={link.href}
+                onClick={() => setMobileMenuOpen(false)}
+                className={`block text-sm font-semibold px-3 py-2 rounded-md transition-colors ${
+                  active
+                    ? 'text-[#6C5CE7] bg-[#EEEBFF]'
+                    : 'text-[#172033] hover:text-[#6C5CE7] hover:bg-[#EEEBFF]'
+                }`}
+              >
+                {link.label}
+              </Link>
+            );
+          })}
+          <div className="pt-3 border-t border-[#E1E5EE]">
+            <Link
+              href={navigation.cta.href}
               onClick={() => setMobileMenuOpen(false)}
               className="w-full flex items-center justify-center gap-2 text-xs font-semibold text-white bg-[#6C5CE7] py-2.5 rounded-lg shadow-sm shadow-[#6C5CE7]/30"
             >
-              <span>View Product Work</span>
+              <span>{navigation.cta.label}</span>
               <ArrowUpRight className="w-3.5 h-3.5" />
-            </a>
+            </Link>
           </div>
         </div>
       )}

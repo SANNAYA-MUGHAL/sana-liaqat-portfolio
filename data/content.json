@@ -1,0 +1,1341 @@
+{
+  "seo": {
+    "title": "Sana Liaqat | Product Manager for FinTech and AI Products",
+    "description": "7+ years across FinTech, marketplaces and SaaS. Cut order cancellations by 33%, delivered payment and super-app integrations, and build AI products end to end.",
+    "siteName": "Sana Liaqat Portfolio",
+    "keywords": [
+      "Product Manager",
+      "Technical Product Manager",
+      "FinTech Product Manager",
+      "AI Product Manager",
+      "SaaS Product Manager",
+      "Marketplace Product Manager",
+      "Product Portfolio",
+      "Sana Liaqat"
+    ],
+    "person": {
+      "name": "Sana Liaqat",
+      "jobTitle": "Product Manager",
+      "email": "sannayamughal9@gmail.com",
+      "linkedInUrl": "https://www.linkedin.com/in/sanaliaqatpage/",
+      "knowsAbout": [
+        "Product Management",
+        "Technical Product Management",
+        "FinTech",
+        "Payments and Orchestration",
+        "Marketplaces",
+        "API and SDK Integrations",
+        "Workflow Automation",
+        "Product Analytics",
+        "Quality Assurance",
+        "AI Product Development"
+      ]
+    }
+  },
+  "navigation": {
+    "brandInitials": "SL",
+    "brandName": "Sana Liaqat",
+    "brandSubtitle": "Product Manager",
+    "links": [
+      { "label": "Home", "href": "/" },
+      { "label": "Work", "href": "/work" },
+      { "label": "Products", "href": "/products" },
+      { "label": "About", "href": "/about" },
+      { "label": "Contact", "href": "/#contact" }
+    ],
+    "cta": {
+      "label": "View Case Studies",
+      "href": "/work"
+    }
+  },
+  "hero": {
+    "status": "Product Manager | Open to global remote roles",
+    "headline": "Product Manager who ships FinTech and AI products, from first insight to production.",
+    "subheading": "7+ years across FinTech, marketplaces and SaaS. I cut order cancellations by 33%, delivered payment and super-app integrations, and now build AI products end to end.",
+    "primaryCta": {
+      "label": "View Case Studies",
+      "href": "/work"
+    },
+    "secondaryCta": {
+      "label": "Download Resume"
+    },
+    "proofStrip": [
+      {
+        "value": "33%",
+        "label": "Fewer order cancellations",
+        "context": "Edit Order"
+      },
+      {
+        "value": "50+",
+        "label": "Product initiatives delivered",
+        "context": "Commerce, FinTech and Ops"
+      },
+      {
+        "value": "7+",
+        "label": "Years experience",
+        "context": "FinTech, SaaS, PropTech and eCommerce"
+      },
+      {
+        "value": "6",
+        "label": "AI and web products built",
+        "context": "From zero to production"
+      }
+    ]
+  },
+  "flagshipSection": {
+    "eyebrow": "FLAGSHIP CASE STUDY",
+    "heading": "Edit Order: Turning Cancellation Patterns Into Retention",
+    "ctaLabel": "Read Full Case Study"
+  },
+  "selectedWorkSection": {
+    "eyebrow": "SELECTED WORK",
+    "heading": "Core Product Case Studies",
+    "subheading": "Four product and platform initiatives across discovery, super-app SDK integration, payment orchestration and marketplace fulfilment.",
+    "allWorkCtaLabel": "View All 6 Case Studies"
+  },
+  "builtProductsSection": {
+    "eyebrow": "PRODUCTS I BUILT",
+    "heading": "AI and Web Products Shipped End to End",
+    "subheading": "Multi-agent and workflow applications built from scratch with explicit human-in-the-loop approval checkpoints.",
+    "seeMoreLabel": "See more built products",
+    "seeMoreDescription": "Also explore FinanceFlow and Bienvenue on the products page."
+  },
+  "builtProducts": [
+    {
+      "slug": "supportswarm",
+      "name": "SupportSwarm",
+      "tagline": "AI customer support and product intelligence platform",
+      "category": "AI Support Platform",
+      "featuredOnHome": true,
+      "problem": "Support teams lose hours triaging repetitive tickets manually while product teams miss recurring root-cause signals buried across conversations.",
+      "whatItDoes": "Uses a coordinated team of specialised AI agents to classify incoming issues, investigate context, draft responses and surface product friction trends.",
+      "humanControl": "Agents prepare drafts and recommended actions for review; human agents approve external replies and escalations before anything is sent.",
+      "overview": "SupportSwarm orchestrates specialist AI agents for intake triage, knowledge lookup, response drafting and trend clustering so support and product operations work from the same signal layer.",
+      "workflowSteps": [
+        "Incoming ticket triage and intent classification",
+        "Specialist agent lookup across product docs and prior incidents",
+        "Draft response and root-cause tag generation",
+        "Human review, edit and approval before customer reply"
+      ],
+      "liveUrl": "TODO: Add SupportSwarm live URL",
+      "githubUrl": "TODO: Add SupportSwarm GitHub URL"
+    },
+    {
+      "slug": "jpilot",
+      "name": "JPilot",
+      "tagline": "Autonomous AI job search and application system",
+      "category": "AI Workflow Automation",
+      "featuredOnHome": true,
+      "problem": "Targeted job searching requires repetitive role screening and tailored application prep without losing accuracy or personal voice.",
+      "whatItDoes": "Discovers relevant roles, scores fit against target criteria, tailors application materials and tracks pipeline status in one workflow.",
+      "humanControl": "Every matched role, tailored document and final submission passes through an explicit human approval gate prior to dispatch.",
+      "overview": "JPilot automates the research and tailoring stages of job applications while reserving final judgment, edits and submission sign-off strictly for the applicant.",
+      "workflowSteps": [
+        "Role discovery and criteria matching",
+        "Gap check and tailored draft preparation",
+        "Human review checkpoint and manual edits",
+        "Approved submission and status tracking"
+      ],
+      "liveUrl": "TODO: Add JPilot live URL",
+      "githubUrl": "TODO: Add JPilot GitHub URL"
+    },
+    {
+      "slug": "fbr-agent",
+      "name": "FBR Agent",
+      "tagline": "Multi-agent AI invoicing assistant for Pakistan FBR Digital Invoicing",
+      "category": "FinTech and Compliance AI",
+      "featuredOnHome": true,
+      "problem": "Complying with Pakistan FBR Digital Invoicing schemas and tax field rules creates manual validation overhead and submission errors for businesses.",
+      "whatItDoes": "Coordinates specialised AI agents to parse invoice inputs, validate mandatory tax fields against FBR Digital Invoicing rules and prepare compliant payloads.",
+      "humanControl": "Financial reviewers inspect validated line items, tax calculations and compliance flags before confirming final invoice submission.",
+      "overview": "FBR Agent streamlines tax-compliant digital invoice preparation for Pakistan's FBR Digital Invoicing Software by automating field checks while enforcing pre-submission review.",
+      "workflowSteps": [
+        "Invoice data intake and line-item parsing",
+        "Tax rule and FBR schema compliance verification",
+        "Exception flagging for reviewer attention",
+        "Human sign-off prior to FBR submission"
+      ],
+      "liveUrl": "TODO: Add FBR Agent live URL",
+      "githubUrl": "TODO: Add FBR Agent GitHub URL"
+    },
+    {
+      "slug": "socialdesk-ai",
+      "name": "SocialDesk AI",
+      "tagline": "Content and marketing engine with one-click Meta publishing",
+      "category": "AI Content Operations",
+      "featuredOnHome": true,
+      "problem": "Maintaining consistent, on-brand social content across Meta channels takes sustained coordination between ideation, copy drafting and publishing.",
+      "whatItDoes": "Generates structured campaign drafts, formats platform-ready copy and schedules posts with one-click Meta publishing.",
+      "humanControl": "Drafts sit in an approval queue where humans edit copy, verify media and explicitly trigger one-click publishing.",
+      "overview": "SocialDesk AI connects campaign planning and AI copy generation with a gated approval queue and direct Meta publishing workflow.",
+      "workflowSteps": [
+        "Campaign topic and audience brief setup",
+        "AI draft generation formatted for Meta placements",
+        "Editorial review and approval queue",
+        "One-click approved Meta publish"
+      ],
+      "liveUrl": "TODO: Add SocialDesk AI live URL",
+      "githubUrl": "TODO: Add SocialDesk AI GitHub URL"
+    },
+    {
+      "slug": "financeflow",
+      "name": "FinanceFlow",
+      "tagline": "Personal and operational finance workflow web product",
+      "category": "FinTech Web App",
+      "featuredOnHome": false,
+      "problem": "TODO: Add exact problem statement for FinanceFlow.",
+      "whatItDoes": "Built end to end from zero to production as part of a 6-product AI and web portfolio. Detailed feature summary ready to be populated.",
+      "humanControl": "Financial categorization, thresholds and outgoing actions require explicit user confirmation.",
+      "overview": "FinanceFlow is one of the 6 AI and web products built from zero to production. Update this entry in data/content.json when detailed copy and URLs are ready.",
+      "workflowSteps": [
+        "TODO: Add workflow step 1 for FinanceFlow",
+        "TODO: Add workflow step 2 for FinanceFlow",
+        "User confirmation before financial actions"
+      ],
+      "liveUrl": "TODO: Add FinanceFlow live URL",
+      "githubUrl": "TODO: Add FinanceFlow GitHub URL"
+    },
+    {
+      "slug": "bienvenue",
+      "name": "Bienvenue",
+      "tagline": "Onboarding and hospitality or welcome web experience",
+      "category": "Web Product",
+      "featuredOnHome": false,
+      "problem": "TODO: Add exact problem statement for Bienvenue.",
+      "whatItDoes": "Built end to end from zero to production as part of a 6-product AI and web portfolio. Detailed feature summary ready to be populated.",
+      "humanControl": "User preferences and published communications remain under direct human control.",
+      "overview": "Bienvenue is one of the 6 AI and web products built from zero to production. Update this entry in data/content.json when detailed copy and URLs are ready.",
+      "workflowSteps": [
+        "TODO: Add workflow step 1 for Bienvenue",
+        "TODO: Add workflow step 2 for Bienvenue",
+        "Human review and confirmation"
+      ],
+      "liveUrl": "TODO: Add Bienvenue live URL",
+      "githubUrl": "TODO: Add Bienvenue GitHub URL"
+    }
+  ],
+  "caseStudies": [
+    {
+      "id": "cancellation-reduction-edit-order",
+      "slug": "cancellation-reduction-edit-order",
+      "projectNumber": "PROJECT 01",
+      "category": "PRODUCT DISCOVERY",
+      "featuredOnHome": true,
+      "isFlagship": true,
+      "title": "Edit Order",
+      "homeTitle": "Edit Order",
+      "subtitle": "How behavioural and production analysis turned a cancellation problem into an Edit Order experience.",
+      "shortDescription": "Used Mixpanel funnels and production logs to uncover why users cancelled committed orders and launched Edit Order, contributing to a 33% reduction in cancellations.",
+      "metric": "33% reduction",
+      "metricLabel": "Order Cancellations",
+      "tags": ["Product Discovery", "Mixpanel", "New Relic", "Customer Behaviour", "Payments"],
+      "company": "elGrocer by Smiles",
+      "domain": "eCommerce | Marketplace | FinTech",
+      "role": "Product, Project and Technical Leadership",
+      "problem": "elGrocer was experiencing significant post-checkout order cancellations. Rather than treating cancellations as one flat metric, product discovery focused on understanding why committed shoppers cancelled immediately after checkout.",
+      "myRoleDescription": "Led cross-functional product discovery across Mixpanel behavioural funnels and New Relic production logs, authored the Edit Order specifications, and coordinated delivery across mobile, backend, retailer portal and payment gateways.",
+      "discovery": {
+        "overview": "Combined Mixpanel funnel analysis with New Relic production log audits to isolate both customer intent and technical failure modes.",
+        "keyPoints": [
+          "Identified a clear behavioural loop where cancelling shoppers immediately rebuilt and re-placed a similar basket.",
+          "Found strong correlation between missed promotional codes, slot adjustments and post-checkout cancellations.",
+          "Audited payment webhooks and found status synchronization drops between checkout, Tabby BNPL and the core database."
+        ],
+        "behaviouralCauses": [
+          "Change delivery slots after realizing scheduling conflicts",
+          "Apply forgotten promotional vouchers or bank discount codes",
+          "Add missing grocery items to the basket",
+          "Recreate essentially the same order shortly after cancellation"
+        ],
+        "technicalCauses": [
+          "Payment-status synchronization gaps between checkout and core database",
+          "Tabby webhook drops causing order state mismatches",
+          "Failed transaction states falsely triggering cancellation flows"
+        ]
+      },
+      "productInsight": "Some customers did not actually want to cancel their order. They wanted to modify it.",
+      "solution": {
+        "overview": "Designed and shipped the Edit Order experience with an operational edit window aligned to picking cutoffs, paired with webhook resilience fixes across payment gateways.",
+        "keyFeatures": [
+          "Change Delivery Slot without cancelling the active order",
+          "Apply Promo Code retroactively with recalculated order totals",
+          "Add Products to the active basket with delta payment handling",
+          "30-minute grace window aligned with supermarket picking schedules"
+        ],
+        "userJourneyBefore": [
+          "Place Order",
+          "Need a Change",
+          "Cancel Order",
+          "Rebuild Cart From Scratch",
+          "Checkout Again"
+        ],
+        "userJourneyAfter": [
+          "Place Order",
+          "Trigger Edit Order",
+          "30-Minute Window",
+          "Modify Items, Slot or Code",
+          "Confirm Changes"
+        ]
+      },
+      "productDecisions": [
+        "Bounded the edit window to 30 minutes to protect supermarket picking workflows and delivery dispatch windows.",
+        "Supported item additions, slot changes and promo adjustments while protecting merchant inventory commitments.",
+        "Handled incremental authorization charges for added items rather than cancelling and re-charging full order totals."
+      ],
+      "complexity": {
+        "technical": [
+          "Synchronous state locking on retailer and picker tablets while a customer is actively editing.",
+          "Webhook idempotency and state reconciliation across Adyen, Tabby and Apple Pay.",
+          "Dynamic basket delta calculation for delivery fees and promo minimum-spend rules."
+        ],
+        "operational": [
+          "Aligning store supervisors so picking waited until the 30-minute edit buffer elapsed.",
+          "Updating support workflows so agents guided customers to self-serve Edit Order instead of manual cancellation."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "33% Reduction in Cancellations",
+        "description": "Achieved a 33% reduction in order cancellations by pairing the self-serve Edit Order product flow with technical payment synchronization fixes.",
+        "highlights": [
+          "33% reduction in order cancellations following Edit Order launch and payment fixes",
+          "Preserved committed baskets by eliminating manual cancel-and-recheckout friction",
+          "Maintained alignment with in-store supermarket picking and dispatch schedules"
+        ]
+      },
+      "whatILearned": [
+        "Segmenting negative metrics by user intent turns apparent churn into clear feature opportunities.",
+        "Marketplace features succeed only when calibrated against physical in-store picking constraints."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "Mixpanel Analytics", "detail": "Event tracking and funnel drop-off" },
+          { "label": "Order Behaviour", "detail": "Pattern: repeat baskets after cancel" },
+          { "label": "Cancellation Patterns", "detail": "Slot change, promo code, add items" },
+          { "label": "Production Logs", "detail": "New Relic log analysis" },
+          { "label": "Payment Failures", "detail": "Webhook sync and state transitions" },
+          { "label": "Edit Order Solution", "detail": "30-min window and delta payment", "badge": "33% Cancellation Drop" }
+        ]
+      }
+    },
+    {
+      "id": "smiles-elgrocer-sdk-integration",
+      "slug": "smiles-elgrocer-sdk-integration",
+      "projectNumber": "PROJECT 02",
+      "category": "PLATFORM",
+      "featuredOnHome": true,
+      "title": "Smiles x elGrocer SDK Integration",
+      "homeTitle": "Smiles x elGrocer SDK Integration",
+      "subtitle": "Embedding elGrocer grocery ordering inside the Smiles super-app.",
+      "shortDescription": "Embedded the elGrocer grocery marketplace inside the Smiles super-app, coordinating APIs, address synchronization, loyalty points and cross-platform UAT.",
+      "metric": "Super-App Integration",
+      "metricLabel": "Cross-Platform Grocery",
+      "tags": ["SDK", "REST APIs", "Embedded Commerce", "Loyalty", "UAT"],
+      "company": "elGrocer by Smiles",
+      "domain": "Platform | Embedded Commerce | Loyalty",
+      "role": "Technical Product and Integration Leadership",
+      "problem": "elGrocer needed to embed its multi-merchant catalog, cart and checkout inside the Smiles super-app cleanly across iOS and Android without breaking identity handshakes, location mapping or loyalty point checkout.",
+      "myRoleDescription": "Owned technical integration requirements, coordinated REST API and SDK contracts across both engineering teams, led end-to-end iOS and Android UAT, and monitored production transactions after launch.",
+      "discovery": {
+        "overview": "Mapped host-app container constraints, SSO token lifecycles, address schema differences and loyalty points synchronization before engineering kickoff.",
+        "keyPoints": [
+          "Evaluated hybrid SDK container constraints inside the parent mobile application.",
+          "Reconciled schema differences between Smiles address profiles and elGrocer geo-fenced store delivery zones.",
+          "Identified token expiration edge cases during extended grocery browsing sessions."
+        ]
+      },
+      "solution": {
+        "overview": "Delivered an embedded SDK marketplace integration connecting Smiles authentication, addresses and loyalty points directly to elGrocer commerce services.",
+        "keyFeatures": [
+          "Contract-aligned API coordination between elGrocer core services and Smiles API gateway",
+          "Bi-directional address synchronization with geo-fenced supermarket delivery zones",
+          "Integrated Smiles loyalty points earn and redemption at checkout",
+          "Order attribution and cross-platform notification routing",
+          "End-to-end UAT coverage across iOS and Android release builds"
+        ]
+      },
+      "productDecisions": [
+        "Implemented silent background token refresh handling to prevent mid-checkout session drops.",
+        "Standardized fallback error states inside the container so parent-app stability stayed protected.",
+        "Aligned cross-platform event attribution to separate Smiles channel orders accurately for operations and reconciliation."
+      ],
+      "complexity": {
+        "technical": [
+          "Native iOS/Android shell communication with the embedded SDK commerce layer.",
+          "Token handshake authentication and customer data isolation.",
+          "Real-time geo-polygon mapping against branch inventory zones."
+        ],
+        "operational": [
+          "Coordinating release gates across two separate engineering teams and app store review cycles.",
+          "Running structured UAT across payment scenarios, address edge cases and loyalty point redemptions."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "Production Super-App Launch",
+        "description": "Shipped the embedded grocery channel inside Smiles across iOS and Android with full loyalty points and address synchronization.",
+        "highlights": [
+          "Launched integrated grocery shopping and loyalty point redemption inside Smiles",
+          "Established repeatable API contracts and cross-platform UAT governance",
+          "Enabled live order status notifications routed back through the host ecosystem"
+        ]
+      },
+      "whatILearned": [
+        "Platform integrations depend on explicit API contracts and defensive handling of session and schema edge cases.",
+        "Disciplined cross-team UAT across real devices catches container issues before customers ever encounter them."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "Smiles Host App", "detail": "User enters grocery experience" },
+          { "label": "SDK Auth Handshake", "detail": "Token exchange and address sync" },
+          { "label": "elGrocer Catalog API", "detail": "Geo-located supermarket inventory" },
+          { "label": "Cart and Points Engine", "detail": "Smiles points and card checkout" },
+          { "label": "Order Dispatch", "detail": "Attribution and operational routing" },
+          { "label": "Live Notifications", "detail": "Bi-directional order status tracking" }
+        ]
+      }
+    },
+    {
+      "id": "split-payment-wallet-orchestration",
+      "slug": "split-payment-wallet-orchestration",
+      "projectNumber": "PROJECT 03",
+      "category": "PAYMENTS",
+      "featuredOnHome": true,
+      "title": "Split Payment and Wallet Orchestration",
+      "homeTitle": "Split Payment and Wallet Orchestration",
+      "subtitle": "Multi-source payment journeys combining primary payment rails, digital wallets, points and promotional balances.",
+      "shortDescription": "Defined split-tender orchestration rules allowing customers to combine points, wallet balance, promos and Adyen card or Apple Pay within one order.",
+      "metric": "Multi-Tender Orchestration",
+      "metricLabel": "FinTech Checkout Architecture",
+      "tags": ["Payments", "Adyen", "Digital Wallet", "Smiles Points", "FinTech"],
+      "company": "elGrocer by Smiles",
+      "domain": "Payments | FinTech | eCommerce",
+      "role": "Product and Technical Leadership (Payments)",
+      "problem": "Customers holding partial wallet credits, loyalty points or promotional discounts could not flexibly combine secondary balances with primary cards or Apple Pay in a predictable checkout ledger.",
+      "myRoleDescription": "Defined payment product requirements, deterministic split-tender deduction waterfalls, partial refund reversal hierarchies and ledger edge-case rules across Adyen, Apple Pay, COD, wallet and loyalty APIs.",
+      "discovery": {
+        "overview": "Mapped checkout friction and post-order ledger failures where weighted grocery items, out-of-stock removals or cancellations touched multiple funding sources simultaneously.",
+        "keyPoints": [
+          "Customers needed transparent calculation across promos, loyalty points, in-app wallet and residual card balance.",
+          "Post-checkout amount changes (weighted fresh produce or unavailable items) required strict refund sequencing.",
+          "Operational support needed clear visibility into how each split order was funded and reversed."
+        ]
+      },
+      "solution": {
+        "overview": "Delivered a deterministic multi-tender payment orchestration sequence supporting primary and secondary payment instruments in a single transaction.",
+        "keyFeatures": [
+          "Primary methods: Adyen Card, Apple Pay, Cash on Delivery (COD), Card on Delivery",
+          "Secondary methods: In-app Wallet, Smiles Points, Promotional discounts",
+          "Deterministic deduction sequence: Promo first, Points second, Wallet third, residual via Primary Rail",
+          "Automated multi-rail reversal rules for out-of-stock adjustments and cancellations"
+        ]
+      },
+      "productDecisions": [
+        "Enforced a fixed deduction waterfall so discounts and points applied before charging primary cash or cards.",
+        "Defined strict partial-refund sequencing prioritizing primary payment rail reversal followed by wallet and point restoration.",
+        "Presented itemized split-payment breakdowns in checkout summaries and customer receipts."
+      ],
+      "complexity": {
+        "technical": [
+          "Out-of-stock partial refunds across asynchronous payment gateways and loyalty ledgers.",
+          "Order-value variances on weighted fresh produce (meat, fruit, deli) after final scale weigh-in.",
+          "Reversal and restoration handling during gateway webhook timeouts or retries."
+        ],
+        "operational": [
+          "Aligning finance reconciliation expectations across card settlements, loyalty liability and COD collections.",
+          "Providing customer care clear ledger states to explain split refunds accurately."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "Multi-Source Checkout Orchestration",
+        "description": "Enabled customers to combine wallets, loyalty points, promos and cards reliably, with clear ledger handling for weighted items and partial refunds.",
+        "highlights": [
+          "Unified Adyen, Apple Pay, COD, wallet balances and Smiles points in one deterministic checkout pipeline",
+          "Standardized split reversal rules for out-of-stock deductions and weighted grocery totals",
+          "Reduced ambiguity across customer receipts, merchant payouts and support tools"
+        ]
+      },
+      "whatILearned": [
+        "In payment products, the real engineering complexity lives in partial refunds, weighted-item deltas and asynchronous reversals rather than the happy path."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "Order Total", "detail": "Example: 50 Total Basket" },
+          { "label": "Promo Code", "detail": "Deduct promotional discount first" },
+          { "label": "Smiles Points", "detail": "Apply loyalty balance second" },
+          { "label": "In-App Wallet", "detail": "Apply stored wallet credit third" },
+          { "label": "Primary Payment Rail", "detail": "Adyen, Apple Pay or COD residual", "badge": "Reconciled Ledger" }
+        ]
+      }
+    },
+    {
+      "id": "substitution-picker-fulfilment",
+      "slug": "substitution-picker-fulfilment",
+      "projectNumber": "PROJECT 04",
+      "category": "MARKETPLACE",
+      "featuredOnHome": true,
+      "title": "Substitution and Picker Fulfilment",
+      "homeTitle": "Substitution and Picker Fulfilment",
+      "subtitle": "Connecting upfront customer preferences with in-store picker out-of-stock workflows.",
+      "shortDescription": "Designed an out-of-stock substitution workflow linking customer checkout preferences, WhatsApp Business updates and a 6-minute picker SLA.",
+      "metric": "6-Minute SLA",
+      "metricLabel": "Customer Control vs Speed",
+      "tags": ["Marketplace", "Picker App", "WhatsApp", "Fulfilment", "SLA"],
+      "company": "elGrocer by Smiles",
+      "domain": "Marketplace | Fulfilment Operations",
+      "role": "Product Leadership (Marketplace Operations)",
+      "problem": "When supermarket items were out of stock on the shelf, ad-hoc phone calls or unapproved replacements slowed down in-store pickers, delayed courier dispatch and frustrated customers.",
+      "myRoleDescription": "Mapped in-store picker workflows, defined upfront checkout preference options, structured the WhatsApp and picker tablet communication loop, and balanced customer approval control against delivery SLAs.",
+      "discovery": {
+        "overview": "Examined store picking bottlenecks where missing SKU resolution stalled entire orders and created downstream courier waiting time.",
+        "keyPoints": [
+          "Unanswered cold calls forced pickers to wait idle in supermarket aisles.",
+          "Customers disliked receiving surprise replacement brands without consent.",
+          "Picking delays rippled directly into driver routing and scheduled delivery windows."
+        ]
+      },
+      "solution": {
+        "overview": "Built a structured multi-channel substitution workflow driven by customer preference at checkout and guarded by an automated 6-minute response window.",
+        "keyFeatures": [
+          "Checkout preference selection: Call, WhatsApp or Remove Item",
+          "Relevant alternative product suggestions inside the picker application",
+          "Automated 6-minute customer approval countdown timer",
+          "Deterministic fallback handling when the 6-minute window expires",
+          "Immediate handoff notification to delivery drivers upon packing completion"
+        ]
+      },
+      "productDecisions": [
+        "Set a bounded 6-minute customer window to balance shopper choice with strict delivery SLA commitments.",
+        "Surfaced relevant in-stock alternatives to reduce manual searching by floor pickers.",
+        "Automated price difference adjustments when customers approved substitute items."
+      ],
+      "complexity": {
+        "technical": [
+          "WhatsApp Business API webhook integration updating live picker tablet states.",
+          "Dynamic basket recalculation and payment delta synchronization on approved substitutes.",
+          "Race-condition handling when a customer responds right as the 6-minute timer expires."
+        ],
+        "operational": [
+          "Designing fast, unmistakable picker UI states usable in busy supermarket aisles.",
+          "Training store teams to honour customer preference flags consistently."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "Balanced Control and Speed",
+        "description": "Replaced ad-hoc out-of-stock calls with a predictable preference-driven workflow protecting both customer choice and fulfilment timelines.",
+        "highlights": [
+          "Upfront customer preference selection integrated directly into checkout and picker apps",
+          "Automated WhatsApp alternative flow bounded by a clear 6-minute SLA",
+          "Cleaner handoff from store picking completion to courier dispatch"
+        ]
+      },
+      "whatILearned": [
+        "Marketplace UX must treat the in-store operator and courier experience as first-class constraints alongside end-consumer convenience."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "Product Unavailable", "detail": "Picker flags out-of-stock item" },
+          { "label": "Customer Preference", "detail": "Call | WhatsApp | Remove Item" },
+          { "label": "Relevant Alternatives", "detail": "Picker suggests matching items" },
+          { "label": "6-Minute SLA Window", "detail": "Timed customer approval loop" },
+          { "label": "Decision or Fallback", "detail": "Approved change or automatic rule" },
+          { "label": "Driver Handoff", "detail": "Order sealed and dispatched" }
+        ]
+      }
+    },
+    {
+      "id": "automated-order-lifecycle-escalation",
+      "slug": "automated-order-lifecycle-escalation",
+      "projectNumber": "PROJECT 05",
+      "category": "AUTOMATION",
+      "featuredOnHome": false,
+      "title": "Automated Order Lifecycle Escalation",
+      "homeTitle": "Automated Order Lifecycle Escalation",
+      "subtitle": "Automated operational intervention when live orders stall across fulfilment stages.",
+      "shortDescription": "Built automated lifecycle state monitoring triggering IVR store alerts and Slack operations escalations before delivery promises slip.",
+      "metric": "Automated Escalation",
+      "metricLabel": "IVR and Slack Triage",
+      "tags": ["Workflow Automation", "IVR", "Slack", "SLA", "Operations"],
+      "company": "elGrocer by Smiles",
+      "domain": "Automation | Operations | Systems",
+      "role": "Product, Project and Operations Leadership",
+      "problem": "During peak order volumes, orders occasionally stalled in transitional fulfilment states when tablet alerts were missed in noisy supermarket stockrooms, causing late deliveries and reactive support firefighting.",
+      "myRoleDescription": "Defined state-by-state duration thresholds, architected automated IVR call escalation with retry rules, and designed actionable Slack ops alerts with support and engineering teams.",
+      "discovery": {
+        "overview": "Analyzed delayed orders and support escalation logs to pinpoint where orders went unmonitored prior to picking and dispatch.",
+        "keyPoints": [
+          "Key delays originated in unaccepted Pending or early Picking states.",
+          "Push notifications on store tablets were easily missed during busy shifts.",
+          "Manual monitoring by operations and support caught stalls too late to protect the delivery slot."
+        ]
+      },
+      "solution": {
+        "overview": "Shipped an automated order lifecycle watchdog monitoring state durations and dispatching tiered voice and Slack interventions.",
+        "keyFeatures": [
+          "State duration monitoring across Pending, In Progress, Picking, Checkout and En Route",
+          "Automated IVR voice calls to the responsible supermarket store",
+          "Configurable retry loop up to 3 attempts if unanswered",
+          "Immediate Slack operations escalation with order context when IVR fails to clear the stall"
+        ]
+      },
+      "productDecisions": [
+        "Used automated telephone IVR calls instead of passive emails or additional tablet pings because voice rings cut through stockroom noise.",
+        "Included direct order metadata inside Slack escalations so operations could act immediately without searching admin tables."
+      ],
+      "complexity": {
+        "technical": [
+          "Event-driven state duration tracking with automatic cancellation of pending IVR retries once an order progresses.",
+          "Telephony IVR integration handling call answer states and retry scheduling.",
+          "Slack webhook alert formatting routed to active operations queues."
+        ],
+        "operational": [
+          "Calibrating duration thresholds so stores received timely reminders without alert fatigue.",
+          "Aligning operations playbook steps with automated escalation triggers."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "Proactive Delay Intervention",
+        "description": "Replaced reactive late-order checks with automated IVR and Slack escalation pipelines that surfaced stalled orders early.",
+        "highlights": [
+          "Automated monitoring across every critical fulfilment lifecycle transition",
+          "Direct voice escalation via IVR up to 3 retries before operations triage",
+          "Reduced manual spreadsheet and queue-watching overhead for support teams"
+        ]
+      },
+      "whatILearned": [
+        "Operational automation creates leverage when it routes the right signal through the right channel at the exact moment an SLA is at risk."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "Fulfilment State Machine", "detail": "Pending -> Picking -> En Route" },
+          { "label": "Threshold Exceeded", "detail": "Order duration triggers monitor" },
+          { "label": "Identify Branch Owner", "detail": "Store contact lookup" },
+          { "label": "Automated IVR Call", "detail": "Store prompt to accept order" },
+          { "label": "Retry Loop", "detail": "Up to 3 automated call attempts" },
+          { "label": "Slack Escalation", "detail": "Urgent alert to operations team", "badge": "Auto-Triage" }
+        ]
+      }
+    },
+    {
+      "id": "delivery-slot-demand-optimization",
+      "slug": "delivery-slot-demand-optimization",
+      "projectNumber": "PROJECT 06",
+      "category": "ANALYTICS",
+      "featuredOnHome": false,
+      "title": "Delivery Slot Demand Optimization",
+      "homeTitle": "Delivery Slot Demand Optimization",
+      "subtitle": "Analyzing 12 months of historical order data to align delivery slot supply with real demand curves.",
+      "shortDescription": "Analyzed approximately 12 months of historical order data in Python to identify demand peaks across hours, weekdays and seasonal periods.",
+      "metric": "12-Month Analysis",
+      "metricLabel": "Demand and Slot Planning",
+      "tags": ["Python", "Product Analytics", "Demand Analysis", "Capacity Planning"],
+      "company": "elGrocer by Smiles",
+      "domain": "Analytics | Data | Capacity Planning",
+      "role": "Product Analytics and Operations Leadership",
+      "problem": "Uniform delivery slot limits left popular evening and weekend slots sold out while leaving off-peak courier and store capacity underutilized.",
+      "myRoleDescription": "Extracted and cleaned approximately 12 months of historical order records in Python, mapped hour-by-hour and seasonal demand patterns, and translated findings into slot capacity recommendations.",
+      "discovery": {
+        "overview": "Performed exploratory data analysis across historical order timestamps, store zones, weekdays and seasonal spikes.",
+        "keyPoints": [
+          "Mapped concentrated demand surges across specific weekday evenings and weekend hours.",
+          "Identified where slot scarcity pushed customers into less desirable windows or cart abandonment.",
+          "Separated store picking limits from fleet dispatch constraints during peak hours."
+        ]
+      },
+      "solution": {
+        "overview": "Built a repeatable demand-analysis model in Python turning historical transaction logs into data-backed delivery slot capacity planning.",
+        "keyFeatures": [
+          "Data extraction and cleansing covering approximately 12 months of historical orders",
+          "Hourly, weekday and seasonal demand distribution curves",
+          "Localized peak window identification per store zone",
+          "Actionable capacity recommendations shared across operations and partner stores"
+        ]
+      },
+      "productDecisions": [
+        "Moved away from flat uniform slot caps toward demand-weighted window allowances.",
+        "Normalized seasonal and holiday anomalies so baseline schedules were not distorted by isolated campaign spikes."
+      ],
+      "complexity": {
+        "technical": [
+          "Cleaning high-volume timestamped transaction exports and handling seasonal calendar shifts.",
+          "Balancing picking throughput limits alongside delivery route density."
+        ],
+        "operational": [
+          "Translating analytical Python findings into practical staffing and slot configurations for operations teams."
+        ]
+      },
+      "outcome": {
+        "primaryMetric": "Data-Driven Slot Allocation",
+        "description": "Replaced guesswork scheduling with empirical demand curves across delivery windows, weekdays and seasonal peaks.",
+        "highlights": [
+          "Modeled approximately 12 months of order velocity across delivery slots",
+          "Surfaced concrete peak bottleneck windows for operations capacity adjustments",
+          "Connected analytics directly to marketplace slot configuration decisions"
+        ]
+      },
+      "whatILearned": [
+        "Analytics creates impact only when translated into concrete operational levers such as slot caps and shift timing."
+      ],
+      "flowDiagram": {
+        "steps": [
+          { "label": "12-Month Historical Orders", "detail": "Cleansed transaction dataset" },
+          { "label": "Time and Day Analysis", "detail": "Hourly velocity curves" },
+          { "label": "Demand Clustering", "detail": "Weekday and seasonal peaks" },
+          { "label": "Bottleneck Mapping", "detail": "Peak capacity pressure points" },
+          { "label": "Slot Planning Rollout", "detail": "Demand-aligned slot allowances", "badge": "Data-Backed" }
+        ]
+      }
+    }
+  ],
+  "experienceSection": {
+    "eyebrow": "EXPERIENCE",
+    "heading": "Professional Experience",
+    "subheading": "Product, technical delivery and quality leadership across regulated FinTech, grocery marketplaces and digital products."
+  },
+  "experience": [
+    {
+      "company": "Bayuti",
+      "title": "Product Manager",
+      "location": "UK (Remote)",
+      "period": "November 2025 to April 2026",
+      "domain": "FinTech and PropTech",
+      "summary": "Owned the roadmap and backlog for a regulated UK property investment platform across web and mobile. Worked with legal and compliance on KYC and AML onboarding journeys (Onfido) in line with FCA requirements. Delivered wallet and payment flows with MangoPay and Plaid, plus resale marketplace and dividend mechanics.",
+      "focusAreas": [
+        "Product Roadmap",
+        "Backlog Management",
+        "KYC and AML (Onfido)",
+        "FCA Compliance",
+        "MangoPay and Plaid",
+        "Resale Marketplace",
+        "Dividend Mechanics"
+      ],
+      "details": [
+        "Owned the product roadmap and backlog across web and mobile for a regulated UK property investment platform.",
+        "Worked closely with legal and compliance stakeholders on KYC and AML investor onboarding journeys (Onfido) aligned with FCA requirements.",
+        "Delivered wallet and payment flows integrating MangoPay e-money infrastructure and Plaid Open Banking.",
+        "Delivered secondary resale marketplace flows and automated dividend distribution mechanics."
+      ]
+    },
+    {
+      "company": "elGrocer by Smiles",
+      "title": "Product, Project and Technical Leadership",
+      "location": "Faisalabad, Pakistan",
+      "period": "June 2022 to October 2025",
+      "domain": "eCommerce, FinTech and Marketplace",
+      "summary": "Led a 28-person cross-functional team across QA, support and delivery. Launched Edit Order, contributing to a 33% reduction in cancellations. Delivered the Smiles super-app integration, split-tender payments, substitution workflow and automated order escalation.",
+      "focusAreas": [
+        "28-Person Cross-Functional Leadership",
+        "Edit Order (33% Cancellation Drop)",
+        "Smiles Super-App SDK",
+        "Split-Tender Payments",
+        "Substitution Workflow",
+        "Automated Order Escalation"
+      ],
+      "details": [
+        "Led a 28-person cross-functional team spanning QA, technical support and product delivery.",
+        "Launched Edit Order following Mixpanel and New Relic discovery, contributing to a 33% reduction in cancellations.",
+        "Delivered the Smiles super-app integration, connecting catalog, addresses, notifications and loyalty points.",
+        "Delivered split-tender checkout orchestration across cards, wallets, loyalty points and promo balances.",
+        "Shipped the out-of-stock substitution workflow (6-minute SLA) and automated IVR and Slack order escalation."
+      ]
+    },
+    {
+      "company": "Dzine Media",
+      "title": "QA Lead",
+      "location": "Faisalabad, Pakistan",
+      "period": "August 2019 to June 2022",
+      "domain": "Web and Mobile Digital Products",
+      "summary": "Led functional, regression and release testing across web and mobile products. Worked with developers and clients to turn requirements into verifiable behaviour.",
+      "focusAreas": [
+        "Quality Assurance",
+        "Functional Testing",
+        "Regression Testing",
+        "Release Validation",
+        "Developer Coordination",
+        "Requirement Verification"
+      ],
+      "details": [
+        "Led functional, regression and release testing across web and mobile applications.",
+        "Collaborated with developers and clients to translate product requirements into verifiable test cases and expected behaviour.",
+        "Managed bug lifecycles, test planning and release validation gates prior to production launches."
+      ]
+    }
+  ],
+  "howIWorkSection": {
+    "eyebrow": "HOW I WORK",
+    "heading": "From Insight to Reliable Execution",
+    "steps": [
+      {
+        "step": "01",
+        "title": "Discover",
+        "line": "Combine funnel data, production logs and user behaviour to isolate real customer friction."
+      },
+      {
+        "step": "02",
+        "title": "Define",
+        "line": "Turn edge cases, business rules and compliance guardrails into crisp, unambiguous requirements."
+      },
+      {
+        "step": "03",
+        "title": "Deliver",
+        "line": "Align engineering, APIs, QA and operations to ship complex workflows reliably."
+      },
+      {
+        "step": "04",
+        "title": "Optimize",
+        "line": "Track post-launch telemetry and customer signals to iterate and compound measurable impact."
+      }
+    ]
+  },
+  "credentialsSection": {
+    "eyebrow": "CREDENTIALS",
+    "heading": "Certifications, Recognition and Languages",
+    "certificationsHeading": "Certifications",
+    "recognitionHeading": "Recognition",
+    "languagesHeading": "Languages"
+  },
+  "certifications": [
+    {
+      "id": "ibm-ai-pm",
+      "title": "IBM AI Product Manager Professional Certificate",
+      "issuer": "IBM | Coursera",
+      "status": "In Progress",
+      "description": "10-course professional certificate covering AI product strategy, product lifecycle management, generative AI fundamentals, Agile methodologies and stakeholder management.",
+      "skillTags": ["AI Product Strategy", "Product Lifecycle", "Generative AI", "Agile", "Stakeholder Management"]
+    },
+    {
+      "id": "google-data-analytics",
+      "title": "Google Data Analytics Professional Certificate",
+      "issuer": "Google | Coursera",
+      "status": "In Progress",
+      "description": "9-course professional certificate covering SQL, R programming, Tableau, data storytelling, statistical thinking and applied analytics.",
+      "skillTags": ["SQL", "R", "Tableau", "Data Analytics", "Data Storytelling", "Statistical Thinking"]
+    },
+    {
+      "id": "gen-ai-prompt-engineering",
+      "title": "Generative AI: Prompt Engineering Basics",
+      "issuer": "IBM | Coursera",
+      "status": "In Progress",
+      "description": "Training covering prompt patterns, model evaluation and practical prompt engineering with generative AI tools.",
+      "skillTags": ["Prompt Engineering", "Generative AI", "Model Evaluation"]
+    },
+    {
+      "id": "ui-ux-design",
+      "title": "UI/UX and Visual Design",
+      "issuer": "e-Rozgaar Program Pakistan",
+      "status": "Completed",
+      "dateBadge": "Completed 2019",
+      "description": "Practical training in UI/UX and visual design using Adobe XD and Adobe Illustrator.",
+      "skillTags": ["UI/UX", "Adobe XD", "Adobe Illustrator", "Prototyping"]
+    },
+    {
+      "id": "web-dev-foundations",
+      "title": "Web Development and Technical Foundations",
+      "issuer": "Virtual Soft",
+      "status": "Completed",
+      "dateBadge": "Completed 2016 to 2017",
+      "description": "Technical foundations covering HTML, CSS, JavaScript, jQuery, PHP, SQL and Java.",
+      "skillTags": ["HTML", "CSS", "JavaScript", "SQL", "Java"]
+    }
+  ],
+  "recognition": [
+    {
+      "id": "award-fintech",
+      "title": "Product Vision and FinTech Domain Recognition",
+      "organization": "elGrocer by Smiles",
+      "date": "October 2024",
+      "category": "Product and FinTech"
+    },
+    {
+      "id": "award-hackathon",
+      "title": "Hackathon Recognition",
+      "subtitle": "Project Management and Product Execution",
+      "organization": "elGrocer by Smiles",
+      "date": "June 2024",
+      "category": "Product Execution"
+    },
+    {
+      "id": "award-kpi",
+      "title": "Best KPI Achiever",
+      "subtitle": "Performance Excellence",
+      "organization": "elGrocer by Smiles",
+      "date": "June 2023",
+      "category": "Performance"
+    },
+    {
+      "id": "award-contribution",
+      "title": "Outstanding Contribution Award",
+      "organization": "elGrocer by Smiles",
+      "date": "June 2023",
+      "category": "Contribution"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Urdu",
+      "proficiency": "Native"
+    },
+    {
+      "language": "English",
+      "proficiency": "B2",
+      "credential": "IELTS Academic, Band 6.5"
+    },
+    {
+      "language": "French",
+      "proficiency": "A1",
+      "statusBadge": "Currently Learning",
+      "isDeveloping": true
+    }
+  ],
+  "about": {
+    "pageEyebrow": "ABOUT SANA LIAQAT",
+    "pageTitle": "Systems Thinking Built From the Ground Up",
+    "pageSubtitle": "How hands-on quality engineering, technical support, delivery leadership and Product Management shape how I build reliable digital products.",
+    "philosophy": {
+      "eyebrow": "PRODUCT THINKING",
+      "heading": "I don't start with features. I start with the problem.",
+      "paragraphs": [
+        "My product approach brings together customer behaviour, business goals, operational realities and technical constraints.",
+        "Working across QA leadership, technical support, project delivery and Product Management taught me not only what users see on screen, but what has to work reliably across APIs, payments and operations behind the interface."
+      ],
+      "quote": "Understanding how systems fail in production makes every product specification sharper before engineering writes the first line of code."
+    },
+    "capabilitiesEyebrow": "CAPABILITIES",
+    "capabilitiesHeading": "Core Product Disciplines",
+    "capabilities": [
+      {
+        "title": "Product Discovery and Strategy",
+        "category": "DISCOVERY",
+        "description": "Turning qualitative user friction and quantitative funnel drop-offs into validated problem statements and prioritized roadmaps.",
+        "skills": ["Problem discovery", "Customer behaviour", "Product requirements", "Prioritization", "Roadmaps", "User journeys"]
+      },
+      {
+        "title": "Product Analytics",
+        "category": "ANALYTICS",
+        "description": "Using behavioural events, production logs and historical distributions to diagnose root causes and measure shipped outcomes.",
+        "skills": ["Mixpanel", "Funnels", "KPI analysis", "Root-cause analysis", "Python", "Data storytelling"]
+      },
+      {
+        "title": "Technical Product Management",
+        "category": "TECHNICAL PM",
+        "description": "Bridging product goals and engineering architecture through contract-aligned APIs, SDK integrations and explicit state flows.",
+        "skills": ["REST APIs", "SDKs", "Webhooks", "Postman", "System integrations", "Data flows"]
+      },
+      {
+        "title": "Payments and FinTech",
+        "category": "FINTECH",
+        "description": "Designing regulated onboarding journeys, multi-tender checkout orchestration, e-money wallets and reconciliation-safe payment states.",
+        "skills": ["Adyen", "Tabby", "MangoPay", "Plaid", "Apple Pay", "Wallets", "Split payments"]
+      },
+      {
+        "title": "Marketplace Products",
+        "category": "MARKETPLACE",
+        "description": "Balancing customer expectations, merchant tooling, store picking constraints and delivery dispatch timelines.",
+        "skills": ["Customer apps", "Retailer apps", "Picker operations", "Driver workflows", "Fulfilment", "Delivery"]
+      },
+      {
+        "title": "Product Delivery and AI Workflows",
+        "category": "DELIVERY AND AI",
+        "description": "Coordinating cross-functional teams, UAT gates and multi-agent AI products designed with human approval guardrails.",
+        "skills": ["Agile", "Jira", "Confluence", "UAT", "Release management", "AI Product Development"]
+      }
+    ],
+    "careerJourneyEyebrow": "JOURNEY",
+    "careerJourneyHeading": "Product Perspective Built Layer by Layer",
+    "careerJourneySubtitle": "From QA leadership at Dzine Media to leading cross-functional delivery at elGrocer by Smiles and managing regulated FinTech products at Bayuti.",
+    "careerJourneyBanner": "Quality -> Systems -> Customers -> Operations -> Delivery -> Product Decisions",
+    "careerJourney": [
+      {
+        "stage": "QUALITY ENGINEERING",
+        "subtitle": "Understanding how products fail.",
+        "insight": "Grounded at Dzine Media in software testing, defect analysis and regression verification. Learned how edge cases break systems and how clear verification criteria protect product quality.",
+        "details": [
+          "Functional, regression and cross-platform web and mobile testing",
+          "Turned ambiguous requirements into verifiable acceptance behaviour"
+        ]
+      },
+      {
+        "stage": "QA LEADERSHIP",
+        "subtitle": "Understanding systems, risks and release quality.",
+        "insight": "Moved from finding individual bugs to owning test strategy, UAT planning and release readiness across web, mobile and partner platforms.",
+        "details": [
+          "Led UAT across mobile, web and internal operational tools",
+          "Aligned engineering execution with business release criteria"
+        ]
+      },
+      {
+        "stage": "TECHNICAL SUPPORT",
+        "subtitle": "Understanding what happens after customers meet the product.",
+        "insight": "Saw firsthand where production reality diverged from design assumptions by investigating live customer escalations and system logs.",
+        "details": [
+          "Analyzed incident logs, escalation threads and recurring ticket patterns",
+          "Pushed root-cause product fixes over temporary support workarounds"
+        ]
+      },
+      {
+        "stage": "PROJECT DELIVERY",
+        "subtitle": "Understanding teams, dependencies and execution.",
+        "insight": "Coordinated cross-functional squads of 28 people across QA, support, engineering and partner teams to ship complex integrations on schedule.",
+        "details": [
+          "Led cross-functional execution across internal teams and third-party APIs",
+          "Managed sprint dependencies, UAT checkpoints and release readiness"
+        ]
+      },
+      {
+        "stage": "PRODUCT MANAGEMENT",
+        "subtitle": "Bringing customer, business, technology and compliance together.",
+        "insight": "Combined behavioural discovery, systems fluency and regulated FinTech execution to define products from zero to production.",
+        "details": [
+          "End-to-end ownership from problem discovery to post-launch optimization",
+          "Built AI products with explicit human approval guardrails"
+        ]
+      }
+    ],
+    "toolboxEyebrow": "FULL TOOLBOX",
+    "toolboxHeading": "Product, Technical, FinTech and AI Toolbox",
+    "toolboxSubtitle": "Tools, frameworks and practices applied across discovery, technical architecture, payments, QA, delivery and AI product building.",
+    "toolbox": [
+      {
+        "id": "pm",
+        "category": "Product Management",
+        "tagline": "Strategy, Discovery, Roadmaps and Lifecycle",
+        "skills": [
+          "Jira", "Confluence", "Trello", "Figma", "Product Roadmapping", "Product Strategy",
+          "Product Discovery", "Product Requirements", "PRDs", "User Stories", "Acceptance Criteria",
+          "Backlog Management", "Prioritization", "Sprint Planning", "Agile", "Scrum", "Kanban",
+          "Stakeholder Management", "Release Planning", "MVP Planning", "Product Lifecycle Management",
+          "A/B Testing", "User Journey Mapping", "Feature Prioritization", "Cross-functional Leadership"
+        ]
+      },
+      {
+        "id": "analytics",
+        "category": "Product Analytics",
+        "tagline": "Funnels, Telemetry and Data-Driven Decisions",
+        "skills": [
+          "Mixpanel", "CleverTap", "Segment", "Python", "Funnel Analysis", "Conversion Analysis",
+          "Retention Analysis", "Product Metrics", "KPI Tracking", "User Behaviour Analysis",
+          "Event Tracking", "Root Cause Analysis", "Data-driven Decision Making"
+        ]
+      },
+      {
+        "id": "technical",
+        "category": "Technical Product",
+        "tagline": "APIs, Integrations and Systems Architecture",
+        "skills": [
+          "Postman", "REST APIs", "Webhooks", "SDKs", "SQL", "API Integrations",
+          "Third-party Integrations", "System Integrations", "JSON", "API Testing",
+          "Client-Server Architecture", "Technical Requirements", "Integration Testing", "Technical Documentation"
+        ]
+      },
+      {
+        "id": "qa",
+        "category": "Quality Assurance",
+        "tagline": "Test Strategy, Defect Lifecycle and UAT",
+        "skills": [
+          "Functional Testing", "Regression Testing", "Integration Testing", "API Testing", "UAT",
+          "Smoke Testing", "Sanity Testing", "End-to-End Testing", "Test Planning", "Test Strategy",
+          "Test Cases", "Bug Lifecycle Management", "Release Validation", "Production Verification",
+          "Risk-based Testing", "Quality Management", "Defect Analysis"
+        ]
+      },
+      {
+        "id": "payments",
+        "category": "Payments and FinTech",
+        "tagline": "Gateways, Wallets, KYC and Split Orchestration",
+        "skills": [
+          "Adyen", "MangoPay", "Plaid", "Tabby", "Apple Pay", "Payment Integrations",
+          "Digital Wallets", "Split Payments", "KYC", "AML", "SCA", "Payment Flows",
+          "Transaction Lifecycle", "FinTech Product Operations", "Onfido"
+        ]
+      },
+      {
+        "id": "ai",
+        "category": "AI and AI Product Development",
+        "tagline": "Multi-Agent Systems, Prompt Engineering and Human Control",
+        "skills": [
+          "ChatGPT", "Claude", "Gemini", "Multi-Agent Workflows", "AI Product Development",
+          "AI-assisted Prototyping", "Prompt Engineering", "Human-in-the-Loop Design",
+          "AI Feature Design", "AI Product Discovery", "AI Testing", "AI Workflow Automation"
+        ]
+      },
+      {
+        "id": "delivery",
+        "category": "Product Delivery and Operations",
+        "tagline": "Execution, Sprints, Releases and Incident Ops",
+        "skills": [
+          "Project Management", "Technical Project Management", "Sprint Management", "Release Management",
+          "Cross-functional Team Leadership", "Stakeholder Communication", "Requirements Management",
+          "Risk Management", "Dependency Management", "Incident Management", "Technical Support Operations",
+          "Product Operations", "Delivery Management", "Post-launch Support", "Process Improvement"
+        ]
+      },
+      {
+        "id": "observability",
+        "category": "Observability and Production",
+        "tagline": "Telemetry, Logging and Issue Investigation",
+        "skills": [
+          "New Relic", "Mezmo", "Application Monitoring", "Production Monitoring", "Log Analysis",
+          "Incident Analysis", "Root Cause Analysis", "Production Issue Investigation",
+          "Performance Monitoring", "Release Monitoring"
+        ]
+      },
+      {
+        "id": "ux",
+        "category": "UX and Product Design",
+        "tagline": "Wireframes, Usability and User Experience",
+        "skills": [
+          "Figma", "Adobe XD", "Adobe Illustrator", "Wireframing", "User Flows",
+          "User Journey Mapping", "UX Review", "Usability Testing", "Product Prototyping"
+        ]
+      },
+      {
+        "id": "documentation",
+        "category": "Documentation",
+        "tagline": "PRDs, Specs, User Stories and Release Notes",
+        "skills": [
+          "PRDs", "Product Requirements", "Functional Requirements", "Technical Documentation",
+          "Confluence Documentation", "User Stories", "Acceptance Criteria", "Process Documentation",
+          "Release Notes", "Product Flows", "API Documentation"
+        ]
+      }
+    ],
+    "fintechPipelineEyebrow": "REGULATED FINTECH INFRASTRUCTURE",
+    "fintechPipelineHeading": "Bayuti Regulated UK FinTech Pipeline",
+    "fintechPipelineSubtitle": "End-to-end fractional property investment flow spanning FCA-aligned onboarding, Onfido KYC/AML, MangoPay and Plaid payment rails, SPV ownership and secondary resale.",
+    "fintechPipelineNodes": [
+      {
+        "id": "investor",
+        "label": "INVESTOR",
+        "stepNumber": 1,
+        "description": "Retail and sophisticated investors accessing fractional UK property investment opportunities across web and mobile.",
+        "regulatoryFocus": "FCA investor classification and onboarding appropriateness journey"
+      },
+      {
+        "id": "onboarding",
+        "label": "ONBOARDING",
+        "stepNumber": 2,
+        "description": "Structured sign-up collecting investor profile details, declarations and compliance acknowledgements.",
+        "regulatoryFocus": "Risk disclosures, suitability steps and clear compliance state tracking"
+      },
+      {
+        "id": "kyc-compliance",
+        "label": "KYC / COMPLIANCE",
+        "stepNumber": 3,
+        "description": "Automated identity verification and anti-money-laundering screening integrated into onboarding.",
+        "externalSystems": ["Onfido"],
+        "regulatoryFocus": "KYC identity verification and AML checks with Onfido in line with FCA rules"
+      },
+      {
+        "id": "payments-wallet",
+        "label": "PAYMENTS AND WALLET",
+        "stepNumber": 4,
+        "description": "Digital wallet funding, Open Banking deposits, withdrawals and segregated client account orchestration.",
+        "externalSystems": ["MangoPay", "Plaid"],
+        "regulatoryFocus": "Wallet accounts and Open Banking payment flows powered by MangoPay and Plaid"
+      },
+      {
+        "id": "property-investment",
+        "label": "PROPERTY INVESTMENT",
+        "stepNumber": 5,
+        "description": "Property listings, investment allocations and checkout confirmation workflows.",
+        "regulatoryFocus": "Clear pre-investment disclosures and transaction ledger integrity"
+      },
+      {
+        "id": "spv-ownership",
+        "label": "SPV / OWNERSHIP",
+        "stepNumber": 6,
+        "description": "Fractional share allocation within ring-fenced property Special Purpose Vehicles.",
+        "regulatoryFocus": "Structured shareholding allocation and investor portfolio records"
+      },
+      {
+        "id": "dividends-resale",
+        "label": "DIVIDENDS / RESALE",
+        "stepNumber": 7,
+        "description": "Rental dividend payouts into investor wallets and secondary resale marketplace trading.",
+        "regulatoryFocus": "Controlled secondary-market listing rules and automated dividend payout journeys"
+      }
+    ],
+    "fintechIntegrations": [
+      {
+        "name": "Onfido",
+        "badge": "KYC and AML",
+        "description": "Identity document checks and AML screening supporting FCA-aligned onboarding."
+      },
+      {
+        "name": "MangoPay",
+        "badge": "Wallets and Payouts",
+        "description": "E-money wallet infrastructure, escrow flows and investor payout orchestration."
+      },
+      {
+        "name": "Plaid",
+        "badge": "Open Banking",
+        "description": "Open Banking account connections and streamlined bank deposit verification."
+      }
+    ],
+    "commerceChainEyebrow": "SYSTEMS THINKING",
+    "commerceChainHeading": "End-to-End Commerce Operating Chain",
+    "commerceChainSubtitle": "How customer touchpoints, checkout, payments, store picking, automated escalation and fleet dispatch connect into one reliable system.",
+    "commerceChainNodes": [
+      {
+        "id": "customer-app",
+        "label": "CUSTOMER APP",
+        "stepNumber": 1,
+        "description": "iOS, Android and embedded Smiles super-app entry points for browsing grocery catalogs and placing orders.",
+        "externalSystems": ["Smiles Super-App"],
+        "responsibilities": [
+          "Embedded SDK host integration",
+          "Address book sync and store geo-zone matching",
+          "Session and SSO token handoffs"
+        ],
+        "relatedProjects": ["smiles-elgrocer-sdk-integration", "cancellation-reduction-edit-order"]
+      },
+      {
+        "id": "catalogue-cart",
+        "label": "CATALOGUE AND CART",
+        "stepNumber": 2,
+        "description": "Multi-branch inventory, promotional rules, pricing and active cart modification states.",
+        "externalSystems": ["Search and Pricing"],
+        "responsibilities": [
+          "Store SKU inventory synchronization",
+          "Promo codes and minimum-spend validation",
+          "Edit Order basket updates inside the 30-minute window"
+        ],
+        "relatedProjects": ["cancellation-reduction-edit-order", "smiles-elgrocer-sdk-integration"]
+      },
+      {
+        "id": "checkout",
+        "label": "CHECKOUT",
+        "stepNumber": 3,
+        "description": "Order configuration capturing delivery windows, out-of-stock substitution preferences and split funding sources.",
+        "externalSystems": ["Delivery Slot Planner"],
+        "responsibilities": [
+          "Delivery slot selection and capacity checks",
+          "Substitution preferences (Call, WhatsApp, Remove)",
+          "Split-tender calculation across points, wallet, promo and card"
+        ],
+        "relatedProjects": ["split-payment-wallet-orchestration", "substitution-picker-fulfilment", "delivery-slot-demand-optimization"]
+      },
+      {
+        "id": "payments",
+        "label": "PAYMENTS",
+        "stepNumber": 4,
+        "description": "Multi-tender payment orchestration, BNPL webhooks and partial-refund reversal logic.",
+        "externalSystems": ["Adyen", "Apple Pay", "Tabby", "Smiles Points Ledger"],
+        "responsibilities": [
+          "Deterministic split-payment authorization sequence",
+          "Webhook resilience across card and BNPL providers",
+          "Partial refunds and loyalty balance reversals"
+        ],
+        "relatedProjects": ["split-payment-wallet-orchestration", "cancellation-reduction-edit-order"]
+      },
+      {
+        "id": "order-management",
+        "label": "ORDER MANAGEMENT",
+        "stepNumber": 5,
+        "description": "Order lifecycle state machine governing store routing, SLA monitoring and automated escalation.",
+        "externalSystems": ["IVR Telephony", "Slack Ops Webhook"],
+        "responsibilities": [
+          "State transitions from Pending to Picking, Checkout and En Route",
+          "Automated duration checks triggering IVR calls and Slack alerts",
+          "Store routing and operational visibility"
+        ],
+        "relatedProjects": ["automated-order-lifecycle-escalation", "cancellation-reduction-edit-order"]
+      },
+      {
+        "id": "retailer-picker",
+        "label": "RETAILER / PICKER",
+        "stepNumber": 6,
+        "description": "In-store picking tablet workflow guiding item gathering and out-of-stock resolution.",
+        "externalSystems": ["WhatsApp Business API", "Store Dashboard"],
+        "responsibilities": [
+          "Barcode and weight capture",
+          "Out-of-stock substitution alternatives within 6-minute SLA",
+          "Edit Order state locking during active modification"
+        ],
+        "relatedProjects": ["substitution-picker-fulfilment", "automated-order-lifecycle-escalation"]
+      },
+      {
+        "id": "driver",
+        "label": "DRIVER",
+        "stepNumber": 7,
+        "description": "Courier handoff and delivery execution connecting packed grocery orders to scheduled routes.",
+        "externalSystems": ["Fleet Dispatch Partners"],
+        "responsibilities": [
+          "Picker-to-driver order handoff",
+          "Route dispatch aligned to slot windows",
+          "Cash-on-delivery and doorstep verification"
+        ],
+        "relatedProjects": ["delivery-slot-demand-optimization", "substitution-picker-fulfilment"]
+      },
+      {
+        "id": "delivery",
+        "label": "DELIVERY",
+        "stepNumber": 8,
+        "description": "Customer doorstep completion, live status alerts and post-order feedback.",
+        "externalSystems": ["Push Notifications", "Customer Support"],
+        "responsibilities": [
+          "Completion alerts and itemized receipts",
+          "Rating and post-order support visibility",
+          "Analytics events closed back into Mixpanel"
+        ],
+        "relatedProjects": ["cancellation-reduction-edit-order", "automated-order-lifecycle-escalation"]
+      }
+    ],
+    "commerceExternalSystems": [
+      { "name": "Smiles", "role": "Super-App and Loyalty Partner" },
+      { "name": "Adyen", "role": "Card Payment Gateway" },
+      { "name": "Tabby", "role": "BNPL Integration" },
+      { "name": "Apple Pay", "role": "Mobile Wallet Checkout" },
+      { "name": "WhatsApp API", "role": "Customer Substitution Updates" },
+      { "name": "IVR", "role": "Automated Store Call Escalation" },
+      { "name": "Slack", "role": "Operations Triage Alerts" }
+    ],
+    "beyondProductEyebrow": "INTERESTS",
+    "beyondProductHeading": "Beyond Product",
+    "beyondProductSubtitle": "Interests outside daily product work that support strategic thinking and steady energy.",
+    "beyondProduct": [
+      {
+        "title": "Strategic Thinking",
+        "activity": "Chess",
+        "description": "An interest in strategy, pattern recognition and structured decision-making.",
+        "iconName": "chess"
+      },
+      {
+        "title": "Active Lifestyle",
+        "activity": "Table Tennis and Football",
+        "description": "Staying active and maintaining focus and energy outside work.",
+        "iconName": "activity"
+      },
+      {
+        "title": "Continuous Learning",
+        "activity": "Emerging Technology, AI and Product Innovation",
+        "description": "Exploring new AI tools, agent workflows and digital product ideas.",
+        "iconName": "lightbulb"
+      }
+    ]
+  },
+  "contact": {
+    "eyebrow": "LET'S CONNECT",
+    "heading": "Open to Global Remote Product Roles",
+    "subheading": "Looking for Product Manager, Technical Product Manager and AI Product opportunities where customer problems, data and complex systems intersect.",
+    "roleLabel": "Product Manager",
+    "domainsLabel": "FinTech | SaaS | Marketplaces | AI Products",
+    "location": "Pakistan | Open to global remote roles",
+    "email": "sannayamughal9@gmail.com",
+    "availabilityNote": "Available for remote product roles across UK, Europe, Middle East and North America.",
+    "resumeBlock": {
+      "eyebrow": "RESUME",
+      "heading": "Download Resume",
+      "description": "Preview and save as PDF for Product Manager or Technical Product Manager roles.",
+      "pmTitle": "Product Manager Resume",
+      "pmSubtitle": "FinTech, Marketplaces, SaaS and AI Products",
+      "technicalTitle": "Technical PM Resume",
+      "technicalSubtitle": "APIs, SDKs, Payment Flows and QA Rigour",
+      "executiveSummary": "Product Manager with 7+ years across FinTech, marketplaces, SaaS and PropTech. Cut order cancellations by 33% at elGrocer by Smiles, delivered Smiles super-app and split-tender payment integrations, managed regulated UK property investment workflows at Bayuti (Onfido, MangoPay, Plaid), and build AI products end to end."
+    }
+  },
+  "footer": {
+    "roleSummary": "Product Manager | FinTech, Marketplaces, SaaS and AI",
+    "email": "sannayamughal9@gmail.com",
+    "linkedInUrl": "https://www.linkedin.com/in/sanaliaqatpage/",
+    "linkedInLabel": "LinkedIn"
+  }
+}
