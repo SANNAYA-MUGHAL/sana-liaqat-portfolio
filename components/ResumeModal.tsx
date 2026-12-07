@@ -35,7 +35,7 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
 
   if (!isOpen) return null;
 
-  const { contact, hero, experience, about, certifications, recognition, languages } = content;
+  const { contact, hero, experience, about, certifications, recognition, languages, education } = content;
   const { resumeBlock } = contact;
 
   const handlePrint = () => {
@@ -243,24 +243,38 @@ export const ResumeModal: React.FC<ResumeModalProps> = ({
               </div>
             </div>
 
-            <div className="space-y-3">
-              <h3 className="text-xs font-mono font-bold text-[#6C5CE7] print:text-black uppercase tracking-wider">
-                Languages
-              </h3>
-              <div className="space-y-2 text-xs">
-                {languages.map((lang) => (
-                  <div key={lang.language} className="p-2.5 rounded-lg bg-[#F7F8FC] print:bg-transparent border border-[#E1E5EE] print:border-gray-300 flex items-center justify-between">
-                    <div>
-                      <span className="font-semibold text-[#172033] print:text-black">{lang.language}</span>
-                      {lang.credential && (
-                        <div className="text-[10px] text-[#5F687A] font-mono">{lang.credential}</div>
-                      )}
+            <div className="space-y-4">
+              <div className="space-y-3">
+                <h3 className="text-xs font-mono font-bold text-[#6C5CE7] print:text-black uppercase tracking-wider">
+                  Languages
+                </h3>
+                <div className="space-y-2 text-xs">
+                  {languages.map((lang) => (
+                    <div key={lang.language} className="p-2.5 rounded-lg bg-[#F7F8FC] print:bg-transparent border border-[#E1E5EE] print:border-gray-300 flex items-center justify-between">
+                      <div>
+                        <span className="font-semibold text-[#172033] print:text-black">{lang.language}</span>
+                        {lang.credential && (
+                          <div className="text-[10px] text-[#5F687A] font-mono">{lang.credential}</div>
+                        )}
+                      </div>
+                      <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-white print:bg-transparent border border-[#E1E5EE] text-[#6C5CE7] font-semibold">
+                        {lang.proficiency} {lang.statusBadge ? `| ${lang.statusBadge}` : ''}
+                      </span>
                     </div>
-                    <span className="text-[11px] font-mono px-2 py-0.5 rounded bg-white print:bg-transparent border border-[#E1E5EE] text-[#6C5CE7] font-semibold">
-                      {lang.proficiency} {lang.statusBadge ? `| ${lang.statusBadge}` : ''}
-                    </span>
+                  ))}
+                </div>
+              </div>
+
+              <div className="space-y-2 pt-2 border-t border-[#E1E5EE] print:border-gray-300">
+                <h3 className="text-xs font-mono font-bold text-[#6C5CE7] print:text-black uppercase tracking-wider">
+                  Education
+                </h3>
+                <div className="p-2.5 rounded-lg bg-[#F7F8FC] print:bg-transparent border border-[#E1E5EE] print:border-gray-300 text-xs">
+                  <div className="font-semibold text-[#172033] print:text-black">{education.degree}</div>
+                  <div className="text-[11px] text-[#5F687A] font-mono mt-0.5">
+                    {education.institution} | {education.period} | GPA: {education.gpa}
                   </div>
-                ))}
+                </div>
               </div>
             </div>
           </div>

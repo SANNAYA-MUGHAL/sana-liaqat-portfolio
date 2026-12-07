@@ -107,18 +107,18 @@
       "tagline": "AI customer support and product intelligence platform",
       "category": "AI Support Platform",
       "featuredOnHome": true,
-      "problem": "Support teams lose hours triaging repetitive tickets manually while product teams miss recurring root-cause signals buried across conversations.",
-      "whatItDoes": "Uses a coordinated team of specialised AI agents to classify incoming issues, investigate context, draft responses and surface product friction trends.",
-      "humanControl": "Agents prepare drafts and recommended actions for review; human agents approve external replies and escalations before anything is sent.",
-      "overview": "SupportSwarm orchestrates specialist AI agents for intake triage, knowledge lookup, response drafting and trend clustering so support and product operations work from the same signal layer.",
+      "problem": "Support teams lose hours manually triaging repetitive chat, email and voice tickets while recurring engineering bugs remain buried in queues.",
+      "whatItDoes": "Runs a team of specialised AI agents that read chat, email and Urdu/English voice notes, classify intent and urgency, draft replies and file engineering bug reports automatically.",
+      "humanControl": "Agents prepare draft customer replies under human supervision so people review and approve every response before sending.",
+      "overview": "SupportSwarm orchestrates specialist AI agents across multi-channel customer support (chat, email and Urdu/English voice notes) to triage urgency, draft replies and log engineering bug reports.",
       "workflowSteps": [
-        "Incoming ticket triage and intent classification",
-        "Specialist agent lookup across product docs and prior incidents",
-        "Draft response and root-cause tag generation",
-        "Human review, edit and approval before customer reply"
+        "Reads chat, email and Urdu/English voice notes",
+        "Classifies customer intent and ticket urgency",
+        "Drafts customer replies and files engineering bug reports automatically",
+        "Human agents review and approve replies before dispatch"
       ],
       "liveUrl": "TODO: Add SupportSwarm live URL",
-      "githubUrl": "TODO: Add SupportSwarm GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     },
     {
       "slug": "jpilot",
@@ -126,37 +126,37 @@
       "tagline": "Autonomous AI job search and application system",
       "category": "AI Workflow Automation",
       "featuredOnHome": true,
-      "problem": "Targeted job searching requires repetitive role screening and tailored application prep without losing accuracy or personal voice.",
-      "whatItDoes": "Discovers relevant roles, scores fit against target criteria, tailors application materials and tracks pipeline status in one workflow.",
-      "humanControl": "Every matched role, tailored document and final submission passes through an explicit human approval gate prior to dispatch.",
-      "overview": "JPilot automates the research and tailoring stages of job applications while reserving final judgment, edits and submission sign-off strictly for the applicant.",
+      "problem": "Targeted job searching takes hours of screening unverified listings and tailoring resumes and cover letters repeatedly.",
+      "whatItDoes": "Finds verified remote roles and writes tailored resumes and cover letters aligned to each role description.",
+      "humanControl": "Requires explicit human review and approval on every application before anything is submitted.",
+      "overview": "JPilot automates verified remote role discovery and application tailoring while giving you direct approval control over every single application.",
       "workflowSteps": [
-        "Role discovery and criteria matching",
-        "Gap check and tailored draft preparation",
-        "Human review checkpoint and manual edits",
-        "Approved submission and status tracking"
+        "Discovers and filters verified remote job openings",
+        "Writes tailored resumes and cover letters for target roles",
+        "Pauses for human review and edits",
+        "Submits only after explicit user approval"
       ],
       "liveUrl": "TODO: Add JPilot live URL",
-      "githubUrl": "TODO: Add JPilot GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     },
     {
       "slug": "fbr-agent",
       "name": "FBR Agent",
-      "tagline": "Multi-agent AI invoicing assistant for Pakistan FBR Digital Invoicing",
+      "tagline": "Multi-agent AI invoicing assistant for Pakistan FBR Digital Invoicing Software",
       "category": "FinTech and Compliance AI",
       "featuredOnHome": true,
-      "problem": "Complying with Pakistan FBR Digital Invoicing schemas and tax field rules creates manual validation overhead and submission errors for businesses.",
-      "whatItDoes": "Coordinates specialised AI agents to parse invoice inputs, validate mandatory tax fields against FBR Digital Invoicing rules and prepare compliant payloads.",
-      "humanControl": "Financial reviewers inspect validated line items, tax calculations and compliance flags before confirming final invoice submission.",
-      "overview": "FBR Agent streamlines tax-compliant digital invoice preparation for Pakistan's FBR Digital Invoicing Software by automating field checks while enforcing pre-submission review.",
+      "problem": "Complying with Pakistan's FBR Digital Invoicing statutory rules and diagnosing rejected invoices slows down finance workflows.",
+      "whatItDoes": "Uses a multi-agent AI assistant for Pakistan's FBR digital invoicing that answers rule questions with statutory citations and diagnoses rejected invoices.",
+      "humanControl": "Reviewers inspect statutory citations, rejection diagnostics and invoice fields before confirming final submission.",
+      "overview": "FBR Agent assists teams working with Pakistan's FBR Digital Invoicing Software by grounding rule answers in statutory citations and diagnosing invoice rejection causes.",
       "workflowSteps": [
-        "Invoice data intake and line-item parsing",
-        "Tax rule and FBR schema compliance verification",
-        "Exception flagging for reviewer attention",
-        "Human sign-off prior to FBR submission"
+        "Answers FBR statutory rule questions with citations",
+        "Validates invoice payloads against FBR Digital Invoicing fields",
+        "Diagnoses rejected invoices and identifies corrective steps",
+        "Human reviewer confirms invoice details before submission"
       ],
       "liveUrl": "TODO: Add FBR Agent live URL",
-      "githubUrl": "TODO: Add FBR Agent GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     },
     {
       "slug": "socialdesk-ai",
@@ -164,54 +164,54 @@
       "tagline": "Content and marketing engine with one-click Meta publishing",
       "category": "AI Content Operations",
       "featuredOnHome": true,
-      "problem": "Maintaining consistent, on-brand social content across Meta channels takes sustained coordination between ideation, copy drafting and publishing.",
-      "whatItDoes": "Generates structured campaign drafts, formats platform-ready copy and schedules posts with one-click Meta publishing.",
-      "humanControl": "Drafts sit in an approval queue where humans edit copy, verify media and explicitly trigger one-click publishing.",
-      "overview": "SocialDesk AI connects campaign planning and AI copy generation with a gated approval queue and direct Meta publishing workflow.",
+      "problem": "Drafting and coordinating consistent weekly social media posts across Instagram and Facebook requires heavy manual effort.",
+      "whatItDoes": "Generates weekly social media posts and publishes them to Instagram and Facebook with one-click Meta publishing.",
+      "humanControl": "Generated posts sit in a review queue so humans inspect, edit and approve content before publishing to Instagram and Facebook.",
+      "overview": "SocialDesk AI streamlines weekly social content production by pairing AI post generation with a human review gate and one-click Meta publishing to Instagram and Facebook.",
       "workflowSteps": [
-        "Campaign topic and audience brief setup",
-        "AI draft generation formatted for Meta placements",
-        "Editorial review and approval queue",
-        "One-click approved Meta publish"
+        "Generates weekly social media post drafts",
+        "Formats copy for Instagram and Facebook placements",
+        "Queues content for human review and edits",
+        "Publishes approved posts with one click"
       ],
       "liveUrl": "TODO: Add SocialDesk AI live URL",
-      "githubUrl": "TODO: Add SocialDesk AI GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     },
     {
       "slug": "financeflow",
       "name": "FinanceFlow",
-      "tagline": "Personal and operational finance workflow web product",
+      "tagline": "Personal finance app with expense tracking, budget alerts and savings goals (React, TypeScript)",
       "category": "FinTech Web App",
       "featuredOnHome": false,
-      "problem": "TODO: Add exact problem statement for FinanceFlow.",
-      "whatItDoes": "Built end to end from zero to production as part of a 6-product AI and web portfolio. Detailed feature summary ready to be populated.",
-      "humanControl": "Financial categorization, thresholds and outgoing actions require explicit user confirmation.",
-      "overview": "FinanceFlow is one of the 6 AI and web products built from zero to production. Update this entry in data/content.json when detailed copy and URLs are ready.",
+      "problem": "Tracking daily expenses across categories, spotting budget overruns early and staying consistent with savings goals is difficult in manual spreadsheets.",
+      "whatItDoes": "Personal finance web application built with React and TypeScript featuring expense tracking, configurable budget alerts and savings goals.",
+      "humanControl": "Users set their own category budgets, alert thresholds and savings targets, approving every goal update directly.",
+      "overview": "FinanceFlow is a personal finance app built end to end in React and TypeScript with expense tracking, budget alerts and savings goal monitoring.",
       "workflowSteps": [
-        "TODO: Add workflow step 1 for FinanceFlow",
-        "TODO: Add workflow step 2 for FinanceFlow",
-        "User confirmation before financial actions"
+        "Track and categorize personal expenses",
+        "Configure category budget limits and alerts",
+        "Monitor progress against savings goals"
       ],
       "liveUrl": "TODO: Add FinanceFlow live URL",
-      "githubUrl": "TODO: Add FinanceFlow GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     },
     {
       "slug": "bienvenue",
       "name": "Bienvenue",
-      "tagline": "Onboarding and hospitality or welcome web experience",
-      "category": "Web Product",
+      "tagline": "French learning app explaining mistakes with a pronunciation lab (FastAPI, React)",
+      "category": "AI and EdTech Web App",
       "featuredOnHome": false,
-      "problem": "TODO: Add exact problem statement for Bienvenue.",
-      "whatItDoes": "Built end to end from zero to production as part of a 6-product AI and web portfolio. Detailed feature summary ready to be populated.",
-      "humanControl": "User preferences and published communications remain under direct human control.",
-      "overview": "Bienvenue is one of the 6 AI and web products built from zero to production. Update this entry in data/content.json when detailed copy and URLs are ready.",
+      "problem": "Standard language drills mark answers right or wrong without explaining the underlying reason a learner made a mistake.",
+      "whatItDoes": "French learning app built with FastAPI and React that explains why a learner made a mistake and includes a dedicated pronunciation lab.",
+      "humanControl": "Learners control study pace, focus areas and pronunciation lab repetitions directly.",
+      "overview": "Bienvenue is a French learning web application powered by FastAPI and React that diagnoses why a learner made a mistake and provides an interactive pronunciation lab.",
       "workflowSteps": [
-        "TODO: Add workflow step 1 for Bienvenue",
-        "TODO: Add workflow step 2 for Bienvenue",
-        "Human review and confirmation"
+        "Complete guided French language exercises",
+        "Receive clear explanations of why specific mistakes occurred",
+        "Practice speaking accuracy in the pronunciation lab"
       ],
       "liveUrl": "TODO: Add Bienvenue live URL",
-      "githubUrl": "TODO: Add Bienvenue GitHub URL"
+      "githubUrl": "https://github.com/SANNAYA-MUGHAL"
     }
   ],
   "caseStudies": [
@@ -709,8 +709,9 @@
       ],
       "details": [
         "Owned the product roadmap and backlog across web and mobile for a regulated UK property investment platform.",
-        "Worked closely with legal and compliance stakeholders on KYC and AML investor onboarding journeys (Onfido) aligned with FCA requirements.",
-        "Delivered wallet and payment flows integrating MangoPay e-money infrastructure and Plaid Open Banking.",
+        "Worked closely with legal and compliance stakeholders on KYC and AML investor onboarding journeys (Onfido) and DocuSign digital contracts aligned with FCA requirements.",
+        "Delivered wallet and payment flows integrating MangoPay e-money infrastructure and Plaid Open Banking across web, iOS and Android.",
+        "Reduced bug escape rate by 50% through data-driven QA frameworks and root-cause analysis across the product lifecycle.",
         "Delivered secondary resale marketplace flows and automated dividend distribution mechanics."
       ]
     },
@@ -731,9 +732,10 @@
       ],
       "details": [
         "Led a 28-person cross-functional team spanning QA, technical support and product delivery.",
+        "Achieved 99% SLA compliance across 500+ daily Jira support tickets and reduced incident resolution time by 35% through New Relic, Mixpanel and Mezmo observability dashboards.",
         "Launched Edit Order following Mixpanel and New Relic discovery, contributing to a 33% reduction in cancellations.",
         "Delivered the Smiles super-app integration, connecting catalog, addresses, notifications and loyalty points.",
-        "Delivered split-tender checkout orchestration across cards, wallets, loyalty points and promo balances.",
+        "Managed payment integrations spanning Adyen, Tabby (BNPL), Etisalat Payment Gateway, Apple Pay, UTAP, Careem Pay and split-tender wallet flows.",
         "Shipped the out-of-stock substitution workflow (6-minute SLA) and automated IVR and Slack order escalation."
       ]
     },
@@ -754,8 +756,8 @@
       ],
       "details": [
         "Led functional, regression and release testing across web and mobile applications.",
-        "Collaborated with developers and clients to translate product requirements into verifiable test cases and expected behaviour.",
-        "Managed bug lifecycles, test planning and release validation gates prior to production launches."
+        "Designed structured test data frameworks and automated issue-tracking pipelines that reduced bug escape rates by 50%.",
+        "Collaborated with developers and clients to translate product requirements into verifiable test cases and expected behaviour."
       ]
     }
   ],
@@ -880,11 +882,18 @@
     },
     {
       "language": "French",
-      "proficiency": "A1",
+      "proficiency": "A1 / A2 Reading",
       "statusBadge": "Currently Learning",
       "isDeveloping": true
     }
   ],
+  "education": {
+    "degree": "Bachelor of Science in Software Engineering",
+    "institution": "University of Sargodha",
+    "period": "2014 to 2018",
+    "gpa": "3.3 / 4.0",
+    "location": "Faisalabad, Pakistan"
+  },
   "about": {
     "pageEyebrow": "ABOUT SANA LIAQAT",
     "pageTitle": "Systems Thinking Built From the Ground Up",
@@ -1041,7 +1050,8 @@
         "category": "Payments and FinTech",
         "tagline": "Gateways, Wallets, KYC and Split Orchestration",
         "skills": [
-          "Adyen", "MangoPay", "Plaid", "Tabby", "Apple Pay", "Payment Integrations",
+          "Adyen", "MangoPay", "Plaid", "Tabby", "Apple Pay", "Etisalat Payment Gateway",
+          "UTAP (POS)", "Careem Pay", "DocuSign", "Payment Integrations",
           "Digital Wallets", "Split Payments", "KYC", "AML", "SCA", "Payment Flows",
           "Transaction Lifecycle", "FinTech Product Operations", "Onfido"
         ]
@@ -1051,9 +1061,10 @@
         "category": "AI and AI Product Development",
         "tagline": "Multi-Agent Systems, Prompt Engineering and Human Control",
         "skills": [
-          "ChatGPT", "Claude", "Gemini", "Multi-Agent Workflows", "AI Product Development",
-          "AI-assisted Prototyping", "Prompt Engineering", "Human-in-the-Loop Design",
-          "AI Feature Design", "AI Product Discovery", "AI Testing", "AI Workflow Automation"
+          "ChatGPT", "Claude", "Gemini", "Perplexity", "ChatPRD", "Figma AI",
+          "Multi-Agent Workflows", "AI Product Development", "AI-assisted Prototyping",
+          "Prompt Engineering", "Human-in-the-Loop Design", "AI Feature Design",
+          "AI Product Discovery", "AI Testing", "AI Workflow Automation"
         ]
       },
       {
@@ -1062,7 +1073,7 @@
         "tagline": "Execution, Sprints, Releases and Incident Ops",
         "skills": [
           "Project Management", "Technical Project Management", "Sprint Management", "Release Management",
-          "Cross-functional Team Leadership", "Stakeholder Communication", "Requirements Management",
+          "Wrike", "Cross-functional Team Leadership", "Stakeholder Communication", "Requirements Management",
           "Risk Management", "Dependency Management", "Incident Management", "Technical Support Operations",
           "Product Operations", "Delivery Management", "Post-launch Support", "Process Improvement"
         ]
@@ -1072,7 +1083,7 @@
         "category": "Observability and Production",
         "tagline": "Telemetry, Logging and Issue Investigation",
         "skills": [
-          "New Relic", "Mezmo", "Application Monitoring", "Production Monitoring", "Log Analysis",
+          "New Relic", "Mezmo", "Firebase Crashlytics", "Application Monitoring", "Production Monitoring", "Log Analysis",
           "Incident Analysis", "Root Cause Analysis", "Production Issue Investigation",
           "Performance Monitoring", "Release Monitoring"
         ]

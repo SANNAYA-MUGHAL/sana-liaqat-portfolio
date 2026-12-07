@@ -122,6 +122,14 @@ export interface LanguageItem {
   isDeveloping?: boolean;
 }
 
+export interface EducationItem {
+  degree: string;
+  institution: string;
+  period: string;
+  gpa: string;
+  location: string;
+}
+
 export interface CareerStep {
   stage: string;
   subtitle: string;
@@ -247,6 +255,7 @@ export interface PortfolioContent {
   certifications: CertificationItem[];
   recognition: AwardItem[];
   languages: LanguageItem[];
+  education: EducationItem;
   about: {
     pageEyebrow: string;
     pageTitle: string;

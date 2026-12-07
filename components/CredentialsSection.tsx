@@ -1,11 +1,11 @@
 'use client';
 
 import React from 'react';
-import { Award, CheckCircle2, Clock, Globe2 } from 'lucide-react';
+import { Award, CheckCircle2, Clock, Globe2, GraduationCap } from 'lucide-react';
 import { content } from '@/data/content';
 
 export const CredentialsSection: React.FC = () => {
-  const { credentialsSection, certifications, recognition, languages } = content;
+  const { credentialsSection, certifications, recognition, languages, education } = content;
 
   return (
     <section id="credentials" className="py-16 lg:py-24 bg-[#F7F8FC] relative border-b border-[#E1E5EE]">
@@ -78,44 +78,62 @@ export const CredentialsSection: React.FC = () => {
             </ul>
           </div>
 
-          {/* Column 3: Languages */}
-          <div className="lg:col-span-3 p-6 rounded-2xl bg-white border border-[#E1E5EE] shadow-[0_2px_12px_-2px_rgba(23,32,51,0.05)]">
-            <h3 className="text-sm font-mono font-bold text-[#6C5CE7] uppercase tracking-wider pb-3 mb-4 border-b border-[#E1E5EE]">
-              {credentialsSection.languagesHeading}
-            </h3>
-            <ul className="space-y-3.5">
-              {languages.map((lang) => (
-                <li key={lang.language} className="flex items-start justify-between gap-2">
-                  <div>
-                    <div className="flex items-center gap-1.5">
-                      <Globe2 className="w-3.5 h-3.5 text-[#6C5CE7]" />
-                      <span className="text-xs sm:text-sm font-bold text-[#172033]">
-                        {lang.language}
-                      </span>
+          {/* Column 3: Languages & Education */}
+          <div className="lg:col-span-3 p-6 rounded-2xl bg-white border border-[#E1E5EE] shadow-[0_2px_12px_-2px_rgba(23,32,51,0.05)] space-y-6">
+            <div>
+              <h3 className="text-sm font-mono font-bold text-[#6C5CE7] uppercase tracking-wider pb-3 mb-4 border-b border-[#E1E5EE]">
+                {credentialsSection.languagesHeading}
+              </h3>
+              <ul className="space-y-3.5">
+                {languages.map((lang) => (
+                  <li key={lang.language} className="flex items-start justify-between gap-2">
+                    <div>
+                      <div className="flex items-center gap-1.5">
+                        <Globe2 className="w-3.5 h-3.5 text-[#6C5CE7]" />
+                        <span className="text-xs sm:text-sm font-bold text-[#172033]">
+                          {lang.language}
+                        </span>
+                      </div>
+                      {lang.credential && (
+                        <div className="text-[11px] text-[#5F687A] mt-0.5">
+                          {lang.credential}
+                        </div>
+                      )}
+                      {lang.statusBadge && (
+                        <div className="text-[11px] font-semibold text-[#6C5CE7] mt-0.5">
+                          {lang.statusBadge}
+                        </div>
+                      )}
                     </div>
-                    {lang.credential && (
-                      <div className="text-[11px] text-[#5F687A] mt-0.5">
-                        {lang.credential}
-                      </div>
-                    )}
-                    {lang.statusBadge && (
-                      <div className="text-[11px] font-semibold text-[#6C5CE7] mt-0.5">
-                        {lang.statusBadge}
-                      </div>
-                    )}
-                  </div>
-                  <span
-                    className={`px-2 py-0.5 rounded-md text-[11px] font-mono font-bold flex-shrink-0 ${
-                      lang.isDeveloping
-                        ? 'bg-[#EEEBFF] text-[#6C5CE7] border border-[#D4CCFC]'
-                        : 'bg-[#F0F2FA] text-[#172033] border border-[#E1E5EE]'
-                    }`}
-                  >
-                    {lang.proficiency}
-                  </span>
-                </li>
-              ))}
-            </ul>
+                    <span
+                      className={`px-2 py-0.5 rounded-md text-[11px] font-mono font-bold flex-shrink-0 ${
+                        lang.isDeveloping
+                          ? 'bg-[#EEEBFF] text-[#6C5CE7] border border-[#D4CCFC]'
+                          : 'bg-[#F0F2FA] text-[#172033] border border-[#E1E5EE]'
+                      }`}
+                    >
+                      {lang.proficiency}
+                    </span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+
+            <div className="pt-4 border-t border-[#E1E5EE]">
+              <div className="flex items-center gap-1.5 text-xs font-mono font-bold text-[#6C5CE7] uppercase tracking-wider mb-2">
+                <GraduationCap className="w-3.5 h-3.5" />
+                <span>Education</span>
+              </div>
+              <div className="text-xs font-bold text-[#172033] leading-snug">
+                {education.degree}
+              </div>
+              <div className="text-[11px] text-[#5F687A] mt-0.5">
+                {education.institution} | {education.period}
+              </div>
+              <div className="text-[11px] font-mono text-[#5F687A] mt-0.5">
+                GPA: {education.gpa}
+              </div>
+            </div>
           </div>
         </div>
       </div>
