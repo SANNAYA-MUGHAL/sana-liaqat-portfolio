@@ -40,6 +40,7 @@
       { "label": "Home", "href": "/" },
       { "label": "Work", "href": "/work" },
       { "label": "Products", "href": "/products" },
+      { "label": "Services", "href": "/#roles-i-can-fill" },
       { "label": "About", "href": "/about" },
       { "label": "Contact", "href": "/#contact" }
     ],
@@ -789,43 +790,62 @@
       ]
     }
   ],
-  "roleCapabilitiesSection": {
-    "eyebrow": "WHAT I CAN DO FOR YOU",
-    "heading": "What I Can Do For Your Team",
-    "subheading": "Three role tracks backed directly by shipped products, quality systems and operational delivery.",
-    "columns": [
+  "rolesICanFillSection": {
+    "eyebrow": "ROLES I CAN FILL",
+    "heading": "Roles I can fill",
+    "subheading": "Four employment roles across global remote product, delivery, QA and technical support teams.",
+    "cards": [
       {
-        "id": "product-delivery",
-        "title": "Product and Delivery",
-        "cvTrackId": "product-project-delivery",
-        "cvLinkLabel": "Get Product and Delivery CV",
-        "bullets": [
-          "Owned the roadmap and backlog for Bayuti's regulated UK property investment platform across Onfido KYC/AML, MangoPay, Plaid, resale marketplace and dividends.",
-          "Launched Edit Order at elGrocer by Smiles after Mixpanel and New Relic root-cause discovery, contributing to a 33% reduction in cancellations.",
-          "Delivered the Smiles super-app SDK integration, split-tender payments, substitution workflow and automated order escalation."
-        ]
+        "id": "product-manager",
+        "title": "Product Manager",
+        "forWho": "FinTech, marketplace, SaaS and AI teams.",
+        "whatIDo": [
+          "Own the roadmap and backlog, turning data and customer problems into clear requirements.",
+          "Design payment, wallet, KYC and AML journeys in regulated environments.",
+          "Build AI products end to end with human approval workflows."
+        ],
+        "proof": "Edit Order (33% fewer order cancellations), Bayuti regulated platform, products I built.",
+        "discussTopic": "Product Manager role",
+        "cvTrackId": "product-project-delivery"
       },
       {
-        "id": "qa",
-        "title": "QA",
-        "cvTrackId": "qa-manager",
-        "cvLinkLabel": "Get QA Manager CV",
-        "bullets": [
-          "Led functional, regression and release testing across web and mobile products at Dzine Media and elGrocer by Smiles.",
-          "Worked directly with developers and clients to translate requirements into verifiable behaviour and release gates.",
-          "Reduced bug escape rates by 50% using structured test data frameworks and root-cause QA pipelines."
-        ]
+        "id": "project-delivery-manager",
+        "title": "Project and Delivery Manager",
+        "forWho": "Teams that need predictable delivery across engineering, QA and operations.",
+        "whatIDo": [
+          "Plan releases and coordinate cross-team delivery schedules.",
+          "Manage cross-functional dependencies and align stakeholders.",
+          "Run execution across engineering, QA and operations and handle escalations."
+        ],
+        "proof": "Led a 28-person cross-functional team at elGrocer by Smiles, delivered the Smiles super-app integration.",
+        "discussTopic": "Project and Delivery Manager role",
+        "cvTrackId": "product-project-delivery"
       },
       {
-        "id": "technical-support",
-        "title": "Technical Support",
-        "cvTrackId": "technical-support-manager",
-        "cvLinkLabel": "Get Technical Support CV",
-        "bullets": [
-          "Led a 28-person cross-functional team spanning QA, technical support and delivery at elGrocer by Smiles.",
-          "Achieved 99% SLA compliance across 500+ daily Jira support tickets with structured feedback routed to engineering and product.",
-          "Reduced incident resolution time by 35% through New Relic, Mixpanel and Mezmo observability and troubleshooting."
-        ]
+        "id": "qa-manager",
+        "title": "QA Manager",
+        "forWho": "Teams that need a quality owner for web and mobile releases.",
+        "whatIDo": [
+          "Lead test strategy and release planning across web and mobile builds.",
+          "Run functional, regression and release testing alongside clear bug reporting.",
+          "Execute SQL data validation and post-fix audits to verify production accuracy."
+        ],
+        "proof": "QA Manager at elGrocer by Smiles, QA Lead at Dzine Media, SQL validation on Order Cancellation and Order Editing.",
+        "discussTopic": "QA Manager role",
+        "cvTrackId": "qa-manager"
+      },
+      {
+        "id": "technical-support-manager",
+        "title": "Technical Support Manager",
+        "forWho": "Teams that need stronger support operations and incident handling.",
+        "whatIDo": [
+          "Lead technical support teams and investigate issues directly with SQL queries.",
+          "Manage production incidents and structured operational escalations.",
+          "Connect recurring support insights directly back to permanent product fixes."
+        ],
+        "proof": "Led technical support and project delivery at elGrocer by Smiles, automated order escalation.",
+        "discussTopic": "Technical Support Manager role",
+        "cvTrackId": "technical-support-manager"
       }
     ]
   },
@@ -1365,13 +1385,43 @@
   },
   "contact": {
     "eyebrow": "LET'S CONNECT",
-    "heading": "Open to Global Remote Product Roles",
+    "heading": "Open to Global Remote Roles",
     "subheading": "Looking for Product Manager, Project and Delivery Manager, QA Manager and Technical Support Manager roles where customer problems, data and complex systems intersect.",
     "roleLabel": "Product, Delivery, QA and Technical Support",
     "domainsLabel": "FinTech | SaaS | Marketplaces | AI Products",
     "location": "Pakistan | Open to global remote roles",
     "email": "sannayamughal9@gmail.com",
-    "availabilityNote": "Available for global remote roles across UK, Europe, Middle East and North America."
+    "availabilityNote": "Available for global remote roles across UK, Europe, Middle East and North America.",
+    "form": {
+      "heading": "Send a Message",
+      "nameLabel": "Name",
+      "namePlaceholder": "Your full name",
+      "emailLabel": "Email",
+      "emailPlaceholder": "you@company.com",
+      "topicLabel": "I am contacting you about",
+      "topics": [
+        "Product Manager role",
+        "Project and Delivery Manager role",
+        "QA Manager role",
+        "Technical Support Manager role",
+        "Collaboration",
+        "Other"
+      ],
+      "messageLabel": "Message",
+      "messagePlaceholder": "Tell me about the role, team or project.",
+      "sendButtonLabel": "Send message"
+    },
+    "actions": {
+      "emailButtonLabel": "Email me",
+      "copyEmailLabel": "Copy email",
+      "whatsappLabel": "WhatsApp",
+      "whatsappUrl": "TODO: Confirm WhatsApp number link (https://wa.me/...)",
+      "bookCallLabel": "Book a call",
+      "bookCallUrl": "TODO: Add scheduling link (Cal.com or Calendly)",
+      "linkedInLabel": "Connect on LinkedIn",
+      "linkedInUrl": "https://www.linkedin.com/in/sanaliaqatpage/",
+      "downloadCvLabel": "Download CV"
+    }
   },
   "footer": {
     "roleSummary": "Product Manager | FinTech, Marketplaces, SaaS and AI",

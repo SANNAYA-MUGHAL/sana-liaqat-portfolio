@@ -17,26 +17,29 @@ export const FinTechEcosystem: React.FC = () => {
   );
 
   return (
-    <section id="fintech-ecosystem" className="py-16 lg:py-24 bg-[#F0F2FA] relative border-b border-[#E1E5EE]">
+    <section
+      id="fintech-ecosystem"
+      className="py-16 lg:py-24 bg-[var(--bg-subtle)] relative border-b border-[var(--border-subtle)]"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-emerald-50 border border-emerald-200 text-emerald-700 text-xs font-mono font-semibold tracking-wider uppercase mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[var(--positive-soft)] border border-[var(--positive-border)] text-[var(--positive-text)] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
             {fintechPipelineEyebrow}
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#172033] tracking-tight leading-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight leading-tight">
             {fintechPipelineHeading}
           </h2>
-          <p className="mt-3 text-sm sm:text-base text-[#5F687A] font-normal leading-relaxed">
+          <p className="mt-3 text-sm sm:text-base text-[var(--text-secondary)] font-normal leading-relaxed">
             {fintechPipelineSubtitle}
           </p>
         </div>
 
-        <div className="p-6 sm:p-8 lg:p-10 rounded-3xl bg-white border border-[#E1E5EE] shadow-[0_4px_24px_rgba(23,32,51,0.06)] space-y-8">
-          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-5 border-b border-[#E1E5EE] gap-2">
-            <span className="text-xs font-mono text-emerald-700 font-bold uppercase">
+        <div className="p-6 sm:p-8 lg:p-10 rounded-3xl bg-[var(--bg-card)] border border-[var(--border-subtle)] shadow-sm space-y-8">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between pb-5 border-b border-[var(--border-subtle)] gap-2">
+            <span className="text-xs font-mono text-[var(--positive-text)] font-bold uppercase">
               Regulated Fractional Investment Pipeline
             </span>
-            <span className="text-[11px] font-mono text-[#5F687A]">
+            <span className="text-[11px] font-mono text-[var(--text-muted)]">
               Select any stage to inspect regulatory and integration flow
             </span>
           </div>
@@ -49,13 +52,17 @@ export const FinTechEcosystem: React.FC = () => {
                   key={node.id}
                   type="button"
                   onClick={() => setActiveFintechNode(node)}
-                  className={`p-3 rounded-xl text-left border transition-all duration-200 flex flex-col justify-between ${
+                  className={`p-3 rounded-xl text-left border transition-colors flex flex-col justify-between ${
                     isSelected
-                      ? 'bg-emerald-600 border-emerald-700 text-white shadow-md shadow-emerald-600/30'
-                      : 'bg-[#F7F8FC] border-[#E1E5EE] text-[#172033] hover:border-emerald-500/40 hover:bg-white'
+                      ? 'bg-[var(--positive)] border-[var(--positive-hover)] text-[var(--on-accent)] shadow-sm'
+                      : 'bg-[var(--bg-canvas)] border-[var(--border-ui)] text-[var(--text-primary)] hover:border-[var(--positive)]'
                   }`}
                 >
-                  <span className={`text-[10px] font-mono block mb-1 ${isSelected ? 'text-emerald-100' : 'text-[#5F687A]'}`}>
+                  <span
+                    className={`text-[10px] font-mono block mb-1 ${
+                      isSelected ? 'text-[var(--on-accent)]' : 'text-[var(--text-muted)]'
+                    }`}
+                  >
                     0{node.stepNumber}
                   </span>
                   <span className="text-[11px] sm:text-xs font-bold leading-snug tracking-tight">
@@ -66,45 +73,48 @@ export const FinTechEcosystem: React.FC = () => {
             })}
           </div>
 
-          <div className="p-6 sm:p-8 rounded-2xl bg-[#F7F8FC] border border-[#E1E5EE] grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <div className="p-6 sm:p-8 rounded-2xl bg-[var(--bg-canvas)] border border-[var(--border-subtle)] grid grid-cols-1 lg:grid-cols-12 gap-6">
             <div className="lg:col-span-8 space-y-3">
               <div className="flex items-center gap-3">
-                <span className="text-xs font-mono px-2.5 py-1 rounded bg-emerald-50 border border-emerald-200 text-emerald-700 font-bold">
+                <span className="text-xs font-mono px-2.5 py-1 rounded bg-[var(--positive-soft)] border border-[var(--positive-border)] text-[var(--positive-text)] font-bold">
                   STAGE 0{activeFintechNode.stepNumber}
                 </span>
-                <h3 className="text-xl font-bold text-[#172033]">
+                <h3 className="text-xl font-bold text-[var(--text-primary)]">
                   {activeFintechNode.label}
                 </h3>
               </div>
 
-              <p className="text-sm sm:text-base text-[#5F687A] leading-relaxed">
+              <p className="text-sm sm:text-base text-[var(--text-secondary)] leading-relaxed">
                 {activeFintechNode.description}
               </p>
 
               <div className="pt-2">
-                <span className="text-xs font-mono text-[#5F687A] uppercase tracking-wider block mb-1.5 font-semibold">
+                <span className="text-xs font-mono text-[var(--text-muted)] uppercase tracking-wider block mb-1.5 font-semibold">
                   Regulatory Focus:
                 </span>
-                <div className="p-3.5 rounded-xl bg-white border border-emerald-200 text-xs sm:text-sm text-emerald-900 leading-relaxed font-medium">
+                <div className="p-3.5 rounded-xl bg-[var(--bg-card)] border border-[var(--positive-border)] text-xs sm:text-sm text-[var(--text-primary)] leading-relaxed font-medium">
                   {activeFintechNode.regulatoryFocus}
                 </div>
               </div>
             </div>
 
-            <div className="lg:col-span-4 lg:border-l lg:border-[#E1E5EE] lg:pl-6 flex flex-col justify-center space-y-3">
-              <span className="text-[11px] font-mono text-[#5F687A] uppercase tracking-wider font-semibold">
+            <div className="lg:col-span-4 lg:border-l lg:border-[var(--border-subtle)] lg:pl-6 flex flex-col justify-center space-y-3">
+              <span className="text-[11px] font-mono text-[var(--text-muted)] uppercase tracking-wider font-semibold">
                 Key FinTech Partners:
               </span>
               <div className="space-y-2">
                 {fintechIntegrations.map((item) => (
-                  <div key={item.name} className="p-2.5 rounded-lg bg-white border border-[#E1E5EE] text-xs">
+                  <div
+                    key={item.name}
+                    className="p-2.5 rounded-lg bg-[var(--bg-card)] border border-[var(--border-subtle)] text-xs"
+                  >
                     <div className="flex items-center justify-between mb-0.5">
-                      <span className="font-bold text-[#172033]">{item.name}</span>
-                      <span className="text-[10px] font-mono text-emerald-700 bg-emerald-50 px-1.5 py-0.5 rounded border border-emerald-200 font-semibold">
+                      <span className="font-bold text-[var(--text-primary)]">{item.name}</span>
+                      <span className="text-[10px] font-mono text-[var(--positive-text)] bg-[var(--positive-soft)] px-1.5 py-0.5 rounded border border-[var(--positive-border)] font-semibold">
                         {item.badge}
                       </span>
                     </div>
-                    <p className="text-[11px] text-[#5F687A] leading-tight">
+                    <p className="text-[11px] text-[var(--text-secondary)] leading-tight">
                       {item.description}
                     </p>
                   </div>

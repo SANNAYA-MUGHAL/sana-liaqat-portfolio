@@ -13,57 +13,54 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-[#F7F8FC] border-t border-[#E1E5EE] py-12 text-[#5F687A] text-xs">
+    <footer className="bg-[var(--bg-canvas)] border-t border-[var(--border-subtle)] py-12 text-[var(--text-secondary)] text-xs">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Compact Download CV Block in Footer */}
         <CvDownloadBlock variant="footer" />
 
         <div className="flex flex-col sm:flex-row items-center justify-between gap-6">
-          {/* Left branding */}
           <div className="flex items-center gap-3">
-            <div className="w-8 h-8 rounded-lg bg-[#6C5CE7] flex items-center justify-center font-bold text-white text-xs shadow-sm shadow-[#6C5CE7]/30">
+            <div className="w-8 h-8 rounded-lg bg-[var(--accent)] flex items-center justify-center font-bold text-[var(--on-accent)] text-xs shadow-xs">
               {navigation.brandInitials}
             </div>
             <div>
-              <div className="font-bold text-[#172033] text-sm">
+              <div className="font-bold text-[var(--text-primary)] text-sm">
                 {navigation.brandName}
               </div>
-              <div className="text-[11px] font-mono text-[#5F687A]">
+              <div className="text-[11px] font-mono text-[var(--text-muted)]">
                 {footer.roleSummary}
               </div>
             </div>
           </div>
 
-          {/* Center contact links (LinkedIn lives in Footer only) */}
           <div className="flex items-center gap-4 font-mono text-xs flex-wrap justify-center">
             <a
               href={`mailto:${footer.email}?subject=Role%20Opportunity`}
-              className="inline-flex items-center gap-1.5 hover:text-[#6C5CE7] transition-colors"
+              className="inline-flex items-center gap-1.5 text-[var(--text-primary)] hover:text-[var(--accent-text)] transition-colors"
             >
-              <Mail className="w-3.5 h-3.5 text-[#6C5CE7]" />
+              <Mail className="w-3.5 h-3.5 text-[var(--accent-text)]" />
               <span>{footer.email}</span>
             </a>
-            <span className="text-[#CBD5E1]">|</span>
+            <span className="text-[var(--text-muted)]">|</span>
             <a
               href={footer.linkedInUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="inline-flex items-center gap-1.5 hover:text-[#6C5CE7] transition-colors"
+              className="inline-flex items-center gap-1.5 text-[var(--text-primary)] hover:text-[var(--accent-text)] transition-colors"
             >
-              <Linkedin className="w-3.5 h-3.5 text-[#0A66C2]" />
+              <Linkedin className="w-3.5 h-3.5 text-[var(--accent-text)]" />
               <span>{footer.linkedInLabel}</span>
             </a>
           </div>
 
-          {/* Back to top button */}
           <button
             type="button"
             onClick={scrollToTop}
-            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-white hover:bg-[#F0F2FA] border border-[#E1E5EE] hover:border-[#CBD5E1] text-[#172033] font-semibold transition-colors shadow-xs"
+            className="inline-flex items-center gap-2 px-3.5 py-2 rounded-lg bg-[var(--bg-card)] hover:bg-[var(--bg-subtle)] border border-[var(--border-ui)] text-[var(--text-primary)] font-semibold transition-colors shadow-xs"
             aria-label="Scroll to top of page"
           >
             <span>Back to top</span>
-            <ArrowUp className="w-3.5 h-3.5 text-[#6C5CE7]" />
+            <ArrowUp className="w-3.5 h-3.5 text-[var(--accent-text)]" />
           </button>
         </div>
       </div>

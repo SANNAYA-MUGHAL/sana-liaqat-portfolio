@@ -7,18 +7,27 @@ import { FlagshipCaseStudy } from '@/components/FlagshipCaseStudy';
 import { SelectedWork } from '@/components/SelectedWork';
 import { BuiltProductsSection } from '@/components/BuiltProductsSection';
 import { ExperienceSection } from '@/components/ExperienceSection';
-import { RoleCapabilitiesSection } from '@/components/RoleCapabilitiesSection';
+import { RolesICanFillSection } from '@/components/RolesICanFillSection';
 import { HowIWorkSection } from '@/components/HowIWorkSection';
 import { SkillsWithProofSection } from '@/components/SkillsWithProofSection';
 import { CredentialsSection } from '@/components/CredentialsSection';
 import { ContactSection } from '@/components/ContactSection';
 import { Footer } from '@/components/Footer';
+import type { ContactTopicOption } from '@/data/types';
 
 export default function Home() {
+  const [selectedTopic, setSelectedTopic] = useState<ContactTopicOption>('Product Manager role');
   const [selectedCvTrackId, setSelectedCvTrackId] = useState<string | null>(null);
 
+  const handleDiscussRole = (topic: ContactTopicOption, cvTrackId: string) => {
+    setSelectedTopic(topic);
+    setSelectedCvTrackId(cvTrackId);
+    const target = document.getElementById('contact');
+    target?.scrollIntoView({ behavior: 'smooth' });
+  };
+
   return (
-    <div className="min-h-screen bg-background text-[#172033] flex flex-col selection:bg-[#6C5CE7]/20 selection:text-[#172033]">
+    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)] flex flex-col">
       <Navbar />
 
       <main className="flex-grow">
@@ -37,8 +46,8 @@ export default function Home() {
         {/* 5. Experience (3 compact cards) */}
         <ExperienceSection />
 
-        {/* 6. What I Can Do For You (3 Role Columns) */}
-        <RoleCapabilitiesSection onSelectCvTrack={setSelectedCvTrackId} />
+        {/* 6. Roles I can fill (2x2 grid) */}
+        <RolesICanFillSection onDiscussRole={handleDiscussRole} />
 
         {/* 7. How I Work */}
         <HowIWorkSection />
@@ -49,8 +58,11 @@ export default function Home() {
         {/* 9. Credentials (Certifications, Recognition, Languages and Education) */}
         <CredentialsSection />
 
-        {/* 10. Contact with Download CV block */}
-        <ContactSection activeCvTrackId={selectedCvTrackId} />
+        {/* 10. Contact Form, Action Buttons & Download CV Block */}
+        <ContactSection
+          selectedTopic={selectedTopic}
+          activeCvTrackId={selectedCvTrackId}
+        />
       </main>
 
       <Footer />

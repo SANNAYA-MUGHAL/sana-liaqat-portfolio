@@ -34,13 +34,16 @@ export const CapabilitiesSection: React.FC = () => {
   };
 
   return (
-    <section id="capabilities" className="py-16 lg:py-24 bg-[#F7F8FC] relative border-b border-[#E1E5EE]">
+    <section
+      id="capabilities"
+      className="py-16 lg:py-24 bg-[var(--bg-canvas)] relative border-b border-[var(--border-subtle)]"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-12">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#EEEBFF] border border-[#D4CCFC] text-[#6C5CE7] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[var(--accent-soft)] border border-[var(--accent-border)] text-[var(--accent-text)] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
             {capabilitiesEyebrow}
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#172033] tracking-tight leading-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight leading-tight">
             {capabilitiesHeading}
           </h2>
         </div>
@@ -51,32 +54,32 @@ export const CapabilitiesSection: React.FC = () => {
             return (
               <div
                 key={cap.title}
-                className="p-6 sm:p-7 rounded-2xl bg-white border border-[#E1E5EE] hover:border-[#6C5CE7]/50 transition-all duration-300 shadow-[0_2px_12px_-2px_rgba(23,32,51,0.05)] flex flex-col justify-between group"
+                className="p-6 sm:p-7 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--accent)] transition-colors shadow-xs flex flex-col justify-between group"
               >
                 <div>
                   <div className="flex items-center justify-between mb-4">
-                    <div className="w-10 h-10 rounded-xl bg-[#EEEBFF] border border-[#D4CCFC] flex items-center justify-center text-[#6C5CE7] group-hover:bg-[#6C5CE7] group-hover:text-white transition-all">
+                    <div className="w-10 h-10 rounded-xl bg-[var(--accent-soft)] border border-[var(--accent-border)] flex items-center justify-center text-[var(--accent-text)] group-hover:bg-[var(--accent)] group-hover:text-[var(--on-accent)] transition-colors">
                       <Icon className="w-5 h-5" />
                     </div>
-                    <span className="text-[11px] font-mono text-[#5F687A] uppercase tracking-wider font-semibold">
+                    <span className="text-[11px] font-mono text-[var(--text-muted)] uppercase tracking-wider font-semibold">
                       {cap.category}
                     </span>
                   </div>
 
-                  <h3 className="text-lg font-bold text-[#172033] mb-2">
+                  <h3 className="text-lg font-bold text-[var(--text-primary)] mb-2">
                     {cap.title}
                   </h3>
-                  <p className="text-xs sm:text-sm text-[#5F687A] leading-relaxed mb-6">
+                  <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed mb-6">
                     {cap.description}
                   </p>
                 </div>
 
-                <div className="pt-4 border-t border-[#E1E5EE]">
+                <div className="pt-4 border-t border-[var(--border-subtle)]">
                   <div className="flex flex-wrap gap-1.5">
                     {cap.skills.map((skill) => (
                       <span
                         key={skill}
-                        className="px-2.5 py-1 rounded-md bg-[#F7F8FC] border border-[#E1E5EE] text-xs font-mono text-[#172033] font-medium"
+                        className="px-2.5 py-1 rounded-md bg-[var(--bg-canvas)] border border-[var(--border-subtle)] text-xs font-mono text-[var(--text-primary)] font-medium"
                       >
                         {skill}
                       </span>

@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from 'next';
 import { content } from '@/data/content';
+import { ThemeProvider } from '@/components/ThemeProvider';
 import './globals.css';
 
 export const viewport: Viewport = {
@@ -47,15 +48,15 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" className="scroll-smooth">
+    <html lang="en" data-theme="indigo" className="scroll-smooth">
       <head>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
-      <body className="bg-background text-[#172033] font-sans antialiased selection:bg-[#6C5CE7]/20 selection:text-[#172033]">
-        {children}
+      <body className="bg-[var(--bg-canvas)] text-[var(--text-primary)] font-sans antialiased">
+        <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>
   );

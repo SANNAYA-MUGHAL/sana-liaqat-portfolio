@@ -2,21 +2,117 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #F7F8FC;
-  --foreground: #172033;
+:root,
+[data-theme="indigo"] {
+  --bg-canvas: #F7F8FC;
+  --bg-subtle: #EEF1F9;
+  --bg-card: #FFFFFF;
+  --bg-soft: #EEEBFF;
+  --text-primary: #172033;
+  --text-secondary: #3D4659;
+  --text-muted: #475166;
+  --accent: #5B4BD5;
+  --accent-hover: #4834D4;
+  --accent-text: #4834D4;
+  --on-accent: #FFFFFF;
+  --accent-soft: #EEEBFF;
+  --accent-border: #C4B5FD;
+  --positive: #047857;
+  --positive-hover: #065F46;
+  --positive-text: #047857;
+  --positive-soft: #ECFDF5;
+  --positive-border: #6EE7B7;
+  --border-subtle: #C2CADB;
+  --border-ui: #6E7B91;
+  --error-text: #9F1239;
+  --error-bg: #FFF1F2;
+  --error-border: #E11D48;
+  --focus-ring: #4834D4;
+  --grid-line: rgba(23, 32, 51, 0.04);
+  --nav-bg: rgba(255, 255, 255, 0.96);
+  color-scheme: light;
+}
+
+[data-theme="emerald"] {
+  --bg-canvas: #F4FAF7;
+  --bg-subtle: #E9F4EE;
+  --bg-card: #FFFFFF;
+  --bg-soft: #ECFDF5;
+  --text-primary: #11221B;
+  --text-secondary: #334A40;
+  --text-muted: #3F594D;
+  --accent: #047857;
+  --accent-hover: #065F46;
+  --accent-text: #065F46;
+  --on-accent: #FFFFFF;
+  --accent-soft: #ECFDF5;
+  --accent-border: #6EE7B7;
+  --positive: #047857;
+  --positive-hover: #065F46;
+  --positive-text: #065F46;
+  --positive-soft: #ECFDF5;
+  --positive-border: #6EE7B7;
+  --border-subtle: #B7D3C5;
+  --border-ui: #5B7A6B;
+  --error-text: #9F1239;
+  --error-bg: #FFF1F2;
+  --error-border: #E11D48;
+  --focus-ring: #065F46;
+  --grid-line: rgba(17, 34, 27, 0.04);
+  --nav-bg: rgba(255, 255, 255, 0.96);
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg-canvas: #0B1120;
+  --bg-subtle: #11192C;
+  --bg-card: #162038;
+  --bg-soft: #251F4E;
+  --text-primary: #F8FAFC;
+  --text-secondary: #CBD5E1;
+  --text-muted: #A6B4C8;
+  --accent: #5E4EE6;
+  --accent-hover: #4C3BC5;
+  --accent-text: #C4B5FD;
+  --on-accent: #FFFFFF;
+  --accent-soft: #251F4E;
+  --accent-border: #6D5CE7;
+  --positive: #047857;
+  --positive-hover: #065F46;
+  --positive-text: #6EE7B7;
+  --positive-soft: #093226;
+  --positive-border: #10B981;
+  --border-subtle: #33415C;
+  --border-ui: #7E8CA6;
+  --error-text: #FECDD3;
+  --error-bg: #3B1220;
+  --error-border: #FB7185;
+  --focus-ring: #A78BFA;
+  --grid-line: rgba(248, 250, 252, 0.04);
+  --nav-bg: rgba(11, 17, 32, 0.95);
+  color-scheme: dark;
 }
 
 html {
   scroll-behavior: smooth;
-  color-scheme: light;
 }
 
 body {
-  background-color: var(--background);
-  color: var(--foreground);
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
   font-feature-settings: "cv02", "cv03", "cv04", "cv11";
   overflow-x: hidden;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* Global accessible keyboard focus indicators */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
 }
 
 /* Custom sleek scrollbar */
@@ -26,52 +122,26 @@ body {
 }
 
 ::-webkit-scrollbar-track {
-  background: #F0F2FA;
+  background: var(--bg-subtle);
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #CBD5E1;
+  background: var(--border-ui);
   border-radius: 4px;
 }
 
-::-webkit-scrollbar-thumb:hover {
-  background: #94A3B8;
-}
-
-/* Code and mono styling */
 code {
   font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 }
 
-/* Selection */
 ::selection {
-  background: rgba(108, 92, 231, 0.2);
-  color: #172033;
+  background: var(--accent-soft);
+  color: var(--text-primary);
 }
 
-/* Light tech grid pattern */
-.bg-grid-pattern {
+.bg-light-grid {
   background-size: 40px 40px;
-  background-image: 
-    linear-gradient(to right, rgba(23, 32, 51, 0.04) 1px, transparent 1px),
-    linear-gradient(to bottom, rgba(23, 32, 51, 0.04) 1px, transparent 1px);
-}
-
-.bg-dot-pattern {
-  background-size: 24px 24px;
-  background-image: radial-gradient(rgba(23, 32, 51, 0.08) 1px, transparent 1px);
-}
-
-/* Print Styles for Resume */
-@media print {
-  body {
-    background: #ffffff !important;
-    color: #000000 !important;
-  }
-  nav, footer, .no-print {
-    display: none !important;
-  }
-  .print-only {
-    display: block !important;
-  }
+  background-image:
+    linear-gradient(to right, var(--grid-line) 1px, transparent 1px),
+    linear-gradient(to bottom, var(--grid-line) 1px, transparent 1px);
 }

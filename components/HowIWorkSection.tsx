@@ -23,13 +23,16 @@ export const HowIWorkSection: React.FC = () => {
   };
 
   return (
-    <section id="how-i-work" className="py-16 lg:py-20 bg-[#F0F2FA] relative border-b border-[#E1E5EE]">
+    <section
+      id="how-i-work"
+      className="py-16 lg:py-20 bg-[var(--bg-canvas)] relative border-b border-[var(--border-subtle)]"
+    >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="max-w-3xl mb-10">
-          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#EEEBFF] border border-[#D4CCFC] text-[#6C5CE7] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
+          <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[var(--accent-soft)] border border-[var(--accent-border)] text-[var(--accent-text)] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
             {howIWorkSection.eyebrow}
           </div>
-          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[#172033] tracking-tight">
+          <h2 className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-[var(--text-primary)] tracking-tight">
             {howIWorkSection.heading}
           </h2>
         </div>
@@ -40,20 +43,20 @@ export const HowIWorkSection: React.FC = () => {
             return (
               <div
                 key={item.title}
-                className="p-5 sm:p-6 rounded-2xl bg-white border border-[#E1E5EE] shadow-[0_2px_10px_-2px_rgba(23,32,51,0.04)] hover:border-[#6C5CE7]/40 transition-all"
+                className="p-5 sm:p-6 rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] shadow-xs"
               >
                 <div className="flex items-center justify-between mb-3">
-                  <div className="w-9 h-9 rounded-xl bg-[#EEEBFF] border border-[#D4CCFC] flex items-center justify-center text-[#6C5CE7]">
+                  <div className="w-9 h-9 rounded-xl bg-[var(--accent-soft)] border border-[var(--accent-border)] flex items-center justify-center text-[var(--accent-text)]">
                     <Icon className="w-4 h-4" />
                   </div>
-                  <span className="text-xs font-mono font-semibold text-[#5F687A]">
+                  <span className="text-xs font-mono font-semibold text-[var(--text-muted)]">
                     {item.step}
                   </span>
                 </div>
-                <h3 className="text-lg font-bold text-[#172033] mb-1.5">
+                <h3 className="text-lg font-bold text-[var(--text-primary)] mb-1.5">
                   {item.title}
                 </h3>
-                <p className="text-xs sm:text-sm text-[#5F687A] leading-relaxed">
+                <p className="text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
                   {item.line}
                 </p>
               </div>

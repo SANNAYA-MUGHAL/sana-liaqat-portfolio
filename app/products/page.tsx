@@ -17,19 +17,19 @@ export default function ProductsPage() {
   const { builtProducts } = content;
 
   return (
-    <div className="min-h-screen bg-background text-[#172033] flex flex-col">
+    <div className="min-h-screen bg-[var(--bg-canvas)] text-[var(--text-primary)] flex flex-col">
       <Navbar />
 
       <main className="flex-grow pt-28 pb-20 lg:pt-36 lg:pb-24">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="max-w-3xl mb-12">
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#EEEBFF] border border-[#D4CCFC] text-[#6C5CE7] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
+            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[var(--accent-soft)] border border-[var(--accent-border)] text-[var(--accent-text)] text-xs font-mono font-semibold tracking-wider uppercase mb-3">
               PRODUCTS I BUILT
             </div>
-            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[#172033] tracking-tight leading-tight">
+            <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold text-[var(--text-primary)] tracking-tight leading-tight">
               6 AI and Web Products From Zero to Production
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#5F687A] leading-relaxed">
+            <p className="mt-4 text-base sm:text-lg text-[var(--text-secondary)] leading-relaxed">
               Every multi-agent system and workflow product is designed around an explicit problem, clear operational outputs and strict human-in-the-loop control.
             </p>
           </div>
@@ -38,48 +38,48 @@ export default function ProductsPage() {
             {builtProducts.map((product) => (
               <div
                 key={product.slug}
-                className="rounded-2xl bg-white border border-[#E1E5EE] hover:border-[#6C5CE7]/50 p-6 sm:p-7 flex flex-col justify-between transition-all shadow-[0_2px_12px_-2px_rgba(23,32,51,0.05)]"
+                className="rounded-2xl bg-[var(--bg-card)] border border-[var(--border-subtle)] hover:border-[var(--accent)] p-6 sm:p-7 flex flex-col justify-between transition-colors shadow-xs"
               >
                 <div className="space-y-4">
                   <div className="flex items-start justify-between gap-3">
                     <div>
-                      <span className="text-[11px] font-mono font-semibold text-[#6C5CE7] uppercase tracking-wider">
+                      <span className="text-[11px] font-mono font-semibold text-[var(--accent-text)] uppercase tracking-wider">
                         {product.category}
                       </span>
-                      <h2 className="text-xl font-bold text-[#172033] mt-1">
-                        <Link href={`/products/${product.slug}`} className="hover:text-[#6C5CE7] transition-colors">
+                      <h2 className="text-xl font-bold text-[var(--text-primary)] mt-1">
+                        <Link href={`/products/${product.slug}`} className="hover:text-[var(--accent-text)] transition-colors">
                           {product.name}
                         </Link>
                       </h2>
-                      <p className="text-xs font-medium text-[#5F687A] mt-0.5">
+                      <p className="text-xs font-medium text-[var(--text-muted)] mt-0.5">
                         {product.tagline}
                       </p>
                     </div>
-                    <div className="p-2 rounded-lg bg-[#EEEBFF] text-[#6C5CE7]">
+                    <div className="p-2 rounded-lg bg-[var(--accent-soft)] text-[var(--accent-text)]">
                       <Bot className="w-4 h-4" />
                     </div>
                   </div>
 
-                  <div className="space-y-2.5 text-xs sm:text-sm text-[#5F687A] leading-relaxed">
+                  <div className="space-y-2.5 text-xs sm:text-sm text-[var(--text-secondary)] leading-relaxed">
                     <p>
-                      <strong className="text-[#172033]">Problem: </strong>
+                      <strong className="text-[var(--text-primary)]">Problem: </strong>
                       {product.problem}
                     </p>
                     <p>
-                      <strong className="text-[#172033]">What it does: </strong>
+                      <strong className="text-[var(--text-primary)]">What it does: </strong>
                       {product.whatItDoes}
                     </p>
-                    <div className="p-3 rounded-xl bg-[#F7F8FC] border border-[#E1E5EE] flex items-start gap-2">
-                      <ShieldCheck className="w-4 h-4 text-emerald-600 mt-0.5 flex-shrink-0" />
-                      <div className="text-xs text-[#172033]">
+                    <div className="p-3 rounded-xl bg-[var(--bg-canvas)] border border-[var(--border-subtle)] flex items-start gap-2">
+                      <ShieldCheck className="w-4 h-4 text-[var(--positive-text)] mt-0.5 flex-shrink-0" />
+                      <div className="text-xs text-[var(--text-primary)]">
                         <strong>Human control: </strong>
-                        <span className="text-[#5F687A]">{product.humanControl}</span>
+                        <span className="text-[var(--text-secondary)]">{product.humanControl}</span>
                       </div>
                     </div>
                   </div>
                 </div>
 
-                <div className="pt-5 mt-6 border-t border-[#E1E5EE] flex flex-wrap items-center justify-between gap-3">
+                <div className="pt-5 mt-6 border-t border-[var(--border-subtle)] flex flex-wrap items-center justify-between gap-3">
                   <ProductExternalLinks
                     liveUrl={product.liveUrl}
                     githubUrl={product.githubUrl}
@@ -87,7 +87,7 @@ export default function ProductsPage() {
                   />
                   <Link
                     href={`/products/${product.slug}`}
-                    className="inline-flex items-center gap-1 text-xs font-bold text-[#6C5CE7] hover:text-[#5B4BD5]"
+                    className="inline-flex items-center gap-1 text-xs font-bold text-[var(--accent-text)] hover:underline"
                   >
                     <span>Open Page</span>
                     <ArrowRight className="w-3.5 h-3.5" />

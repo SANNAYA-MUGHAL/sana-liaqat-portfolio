@@ -17,12 +17,22 @@ export interface CvTrack {
   docxUrl: string;
 }
 
-export interface RoleCapabilityColumn {
+export type ContactTopicOption =
+  | 'Product Manager role'
+  | 'Project and Delivery Manager role'
+  | 'QA Manager role'
+  | 'Technical Support Manager role'
+  | 'Collaboration'
+  | 'Other';
+
+export interface RoleICanFillCard {
   id: string;
   title: string;
+  forWho: string;
+  whatIDo: string[];
+  proof: string;
+  discussTopic: ContactTopicOption;
   cvTrackId: string;
-  cvLinkLabel: string;
-  bullets: string[];
 }
 
 export interface SkillWithProofItem {
@@ -265,11 +275,11 @@ export interface PortfolioContent {
     subheading: string;
   };
   experience: ExperienceRole[];
-  roleCapabilitiesSection: {
+  rolesICanFillSection: {
     eyebrow: string;
     heading: string;
     subheading: string;
-    columns: RoleCapabilityColumn[];
+    cards: RoleICanFillCard[];
   };
   howIWorkSection: {
     eyebrow: string;
@@ -338,6 +348,29 @@ export interface PortfolioContent {
     location: string;
     email: string;
     availabilityNote: string;
+    form: {
+      heading: string;
+      nameLabel: string;
+      namePlaceholder: string;
+      emailLabel: string;
+      emailPlaceholder: string;
+      topicLabel: string;
+      topics: ContactTopicOption[];
+      messageLabel: string;
+      messagePlaceholder: string;
+      sendButtonLabel: string;
+    };
+    actions: {
+      emailButtonLabel: string;
+      copyEmailLabel: string;
+      whatsappLabel: string;
+      whatsappUrl: string;
+      bookCallLabel: string;
+      bookCallUrl: string;
+      linkedInLabel: string;
+      linkedInUrl: string;
+      downloadCvLabel: string;
+    };
   };
   footer: {
     roleSummary: string;
