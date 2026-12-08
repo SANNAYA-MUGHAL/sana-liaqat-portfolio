@@ -9,6 +9,32 @@ export interface ProofStripItem {
   context: string;
 }
 
+export interface CvTrack {
+  id: string;
+  roleTitle: string;
+  summary: string;
+  pdfUrl: string;
+  docxUrl: string;
+}
+
+export interface RoleCapabilityColumn {
+  id: string;
+  title: string;
+  cvTrackId: string;
+  cvLinkLabel: string;
+  bullets: string[];
+}
+
+export interface SkillWithProofItem {
+  id: string;
+  skill: string;
+  featuredOnHome: boolean;
+  where: string;
+  whatIDid: string;
+  summaryLine: string;
+  isTodo?: boolean;
+}
+
 export interface CaseStudyFlowStep {
   label: string;
   detail?: string;
@@ -144,13 +170,6 @@ export interface CapabilityItem {
   skills: string[];
 }
 
-export interface ToolboxCategory {
-  id: string;
-  category: string;
-  tagline: string;
-  skills: string[];
-}
-
 export interface CommerceNode {
   id: string;
   label: string;
@@ -214,6 +233,12 @@ export interface PortfolioContent {
     };
     proofStrip: ProofStripItem[];
   };
+  cvDownloads: {
+    eyebrow: string;
+    heading: string;
+    description: string;
+    tracks: CvTrack[];
+  };
   flagshipSection: {
     eyebrow: string;
     heading: string;
@@ -240,10 +265,25 @@ export interface PortfolioContent {
     subheading: string;
   };
   experience: ExperienceRole[];
+  roleCapabilitiesSection: {
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    columns: RoleCapabilityColumn[];
+  };
   howIWorkSection: {
     eyebrow: string;
     heading: string;
     steps: HowIWorkStep[];
+  };
+  skillsWithProofSection: {
+    eyebrow: string;
+    heading: string;
+    subheading: string;
+    aboutHeading: string;
+    aboutSubheading: string;
+    viewMoreLabel: string;
+    items: SkillWithProofItem[];
   };
   credentialsSection: {
     eyebrow: string;
@@ -274,10 +314,6 @@ export interface PortfolioContent {
     careerJourneySubtitle: string;
     careerJourneyBanner: string;
     careerJourney: CareerStep[];
-    toolboxEyebrow: string;
-    toolboxHeading: string;
-    toolboxSubtitle: string;
-    toolbox: ToolboxCategory[];
     fintechPipelineEyebrow: string;
     fintechPipelineHeading: string;
     fintechPipelineSubtitle: string;
@@ -302,16 +338,6 @@ export interface PortfolioContent {
     location: string;
     email: string;
     availabilityNote: string;
-    resumeBlock: {
-      eyebrow: string;
-      heading: string;
-      description: string;
-      pmTitle: string;
-      pmSubtitle: string;
-      technicalTitle: string;
-      technicalSubtitle: string;
-      executiveSummary: string;
-    };
   };
   footer: {
     roleSummary: string;

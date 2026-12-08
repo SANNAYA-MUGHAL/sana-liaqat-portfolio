@@ -2,18 +2,15 @@
 
 import React from 'react';
 import Link from 'next/link';
-import { ArrowRight, Download } from 'lucide-react';
+import { ArrowRight } from 'lucide-react';
 import { content } from '@/data/content';
+import { CvDownloadBlock } from './CvDownloadBlock';
 
-interface HeroProps {
-  onOpenResumeModal?: () => void;
-}
-
-export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal }) => {
+export const Hero: React.FC = () => {
   const { hero } = content;
 
   return (
-    <section className="relative pt-28 pb-16 lg:pt-36 lg:pb-20 overflow-hidden border-b border-[#E1E5EE] bg-[#F7F8FC]">
+    <section className="relative pt-28 pb-16 lg:pt-36 lg:pb-20 overflow-x-clip border-b border-[#E1E5EE] bg-[#F7F8FC]">
       {/* Ambient background glows */}
       <div className="absolute top-1/4 left-1/2 -translate-x-1/2 w-[600px] h-[350px] bg-[#6C5CE7]/10 rounded-full blur-3xl pointer-events-none -z-10" />
       <div className="absolute top-1/3 right-10 w-[300px] h-[300px] bg-sky-500/10 rounded-full blur-3xl pointer-events-none -z-10" />
@@ -21,9 +18,9 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Status Line */}
-        <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#EEEBFF] border border-[#D4CCFC] text-[#6C5CE7] text-xs font-mono font-medium mb-8 shadow-sm">
+        <div className="inline-flex items-center gap-2.5 px-3.5 py-1.5 rounded-full bg-[#EEEBFF] border border-[#D4CCFC] text-[#6C5CE7] text-xs font-mono font-medium mb-8 shadow-sm max-w-full">
           <span className="w-2 h-2 rounded-full bg-emerald-500 flex-shrink-0" aria-hidden="true" />
-          <span>{hero.status}</span>
+          <span className="leading-snug">{hero.status}</span>
         </div>
 
         {/* Main Headline */}
@@ -46,16 +43,7 @@ export const Hero: React.FC<HeroProps> = ({ onOpenResumeModal }) => {
             <ArrowRight className="w-4 h-4" />
           </Link>
 
-          <button
-            type="button"
-            onClick={onOpenResumeModal || (() => {
-              document.getElementById('contact')?.scrollIntoView({ behavior: 'smooth' });
-            })}
-            className="inline-flex items-center gap-2 px-5 py-3.5 rounded-xl bg-white hover:bg-[#F0F2FA] text-[#172033] border border-[#E1E5EE] font-semibold text-sm transition-all hover:-translate-y-0.5 shadow-sm"
-          >
-            <Download className="w-4 h-4 text-[#6C5CE7]" />
-            <span>{hero.secondaryCta.label}</span>
-          </button>
+          <CvDownloadBlock variant="menu" />
         </div>
 
         {/* 4-Item Proof Strip */}

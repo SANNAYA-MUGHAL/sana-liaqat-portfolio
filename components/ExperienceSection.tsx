@@ -29,7 +29,7 @@ export const ExperienceSection: React.FC = () => {
             href="/about#journey"
             className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white hover:bg-[#EEEBFF] text-[#172033] hover:text-[#6C5CE7] border border-[#E1E5EE] hover:border-[#D4CCFC] text-xs font-semibold transition-all shadow-sm self-start md:self-auto"
           >
-            <span>Full Career Journey and Toolbox</span>
+            <span>Full Career Journey and Skills</span>
             <ArrowRight className="w-3.5 h-3.5 text-[#6C5CE7]" />
           </Link>
         </div>

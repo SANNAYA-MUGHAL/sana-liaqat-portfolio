@@ -5,12 +5,12 @@
     "siteName": "Sana Liaqat Portfolio",
     "keywords": [
       "Product Manager",
-      "Technical Product Manager",
+      "Project and Delivery Manager",
+      "QA Manager",
+      "Technical Support Manager",
       "FinTech Product Manager",
       "AI Product Manager",
       "SaaS Product Manager",
-      "Marketplace Product Manager",
-      "Product Portfolio",
       "Sana Liaqat"
     ],
     "person": {
@@ -49,7 +49,7 @@
     }
   },
   "hero": {
-    "status": "Product Manager | Open to global remote roles",
+    "status": "Open to Product Manager, Project and Delivery Manager, QA Manager and Technical Support Manager roles | Global remote.",
     "headline": "Product Manager who ships FinTech and AI products, from first insight to production.",
     "subheading": "7+ years across FinTech, marketplaces and SaaS. I cut order cancellations by 33%, delivered payment and super-app integrations, and now build AI products end to end.",
     "primaryCta": {
@@ -57,7 +57,7 @@
       "href": "/work"
     },
     "secondaryCta": {
-      "label": "Download Resume"
+      "label": "Download CV"
     },
     "proofStrip": [
       {
@@ -79,6 +79,34 @@
         "value": "6",
         "label": "AI and web products built",
         "context": "From zero to production"
+      }
+    ]
+  },
+  "cvDownloads": {
+    "eyebrow": "DOWNLOAD CV",
+    "heading": "Download CV",
+    "description": "Select the role track aligned to your team. PDF is the primary format, with DOCX also available.",
+    "tracks": [
+      {
+        "id": "product-project-delivery",
+        "roleTitle": "Product, Project and Delivery Manager",
+        "summary": "Edit Order, Smiles integration, payments and the Bayuti regulated platform.",
+        "pdfUrl": "TODO: /cv/Sana-Liaqat-Product-Project-Delivery-Manager.pdf",
+        "docxUrl": "TODO: /cv/Sana-Liaqat-Product-Project-Delivery-Manager.docx"
+      },
+      {
+        "id": "qa-manager",
+        "roleTitle": "QA Manager",
+        "summary": "Led QA at elGrocer by Smiles and Dzine Media, covering functional, regression and release testing.",
+        "pdfUrl": "TODO: /cv/Sana-Liaqat-QA-Manager.pdf",
+        "docxUrl": "TODO: /cv/Sana-Liaqat-QA-Manager.docx"
+      },
+      {
+        "id": "technical-support-manager",
+        "roleTitle": "Technical Support Manager",
+        "summary": "Led technical support and project delivery for a 28-person cross-functional team at elGrocer by Smiles.",
+        "pdfUrl": "TODO: /cv/Sana-Liaqat-Technical-Support-Manager.pdf",
+        "docxUrl": "TODO: /cv/Sana-Liaqat-Technical-Support-Manager.docx"
       }
     ]
   },
@@ -761,6 +789,46 @@
       ]
     }
   ],
+  "roleCapabilitiesSection": {
+    "eyebrow": "WHAT I CAN DO FOR YOU",
+    "heading": "What I Can Do For Your Team",
+    "subheading": "Three role tracks backed directly by shipped products, quality systems and operational delivery.",
+    "columns": [
+      {
+        "id": "product-delivery",
+        "title": "Product and Delivery",
+        "cvTrackId": "product-project-delivery",
+        "cvLinkLabel": "Get Product and Delivery CV",
+        "bullets": [
+          "Owned the roadmap and backlog for Bayuti's regulated UK property investment platform across Onfido KYC/AML, MangoPay, Plaid, resale marketplace and dividends.",
+          "Launched Edit Order at elGrocer by Smiles after Mixpanel and New Relic root-cause discovery, contributing to a 33% reduction in cancellations.",
+          "Delivered the Smiles super-app SDK integration, split-tender payments, substitution workflow and automated order escalation."
+        ]
+      },
+      {
+        "id": "qa",
+        "title": "QA",
+        "cvTrackId": "qa-manager",
+        "cvLinkLabel": "Get QA Manager CV",
+        "bullets": [
+          "Led functional, regression and release testing across web and mobile products at Dzine Media and elGrocer by Smiles.",
+          "Worked directly with developers and clients to translate requirements into verifiable behaviour and release gates.",
+          "Reduced bug escape rates by 50% using structured test data frameworks and root-cause QA pipelines."
+        ]
+      },
+      {
+        "id": "technical-support",
+        "title": "Technical Support",
+        "cvTrackId": "technical-support-manager",
+        "cvLinkLabel": "Get Technical Support CV",
+        "bullets": [
+          "Led a 28-person cross-functional team spanning QA, technical support and delivery at elGrocer by Smiles.",
+          "Achieved 99% SLA compliance across 500+ daily Jira support tickets with structured feedback routed to engineering and product.",
+          "Reduced incident resolution time by 35% through New Relic, Mixpanel and Mezmo observability and troubleshooting."
+        ]
+      }
+    ]
+  },
   "howIWorkSection": {
     "eyebrow": "HOW I WORK",
     "heading": "From Insight to Reliable Execution",
@@ -784,6 +852,88 @@
         "step": "04",
         "title": "Optimize",
         "line": "Track post-launch telemetry and customer signals to iterate and compound measurable impact."
+      }
+    ]
+  },
+  "skillsWithProofSection": {
+    "eyebrow": "SKILLS WITH PROOF",
+    "heading": "Capabilities Grounded in Real Production Work",
+    "subheading": "Each skill documents where it was applied, what actions were taken and the practical outcome. Unverified items stay marked TODO until real examples are added.",
+    "aboutHeading": "All Skills With Proof",
+    "aboutSubheading": "Full breakdown of core skills from live production environments, plus cards structured ready for verified proof examples.",
+    "viewMoreLabel": "See all 8 Skills With Proof on About",
+    "items": [
+      {
+        "id": "sql",
+        "skill": "SQL",
+        "featuredOnHome": true,
+        "where": "elGrocer by Smiles, live production environment, mainly Order Cancellation and Order Editing.",
+        "whatIDid": "Wrote queries for data retrieval (order details, customer information, transaction records), investigated data inconsistencies, validated that fixes and changes were applied correctly, and ran post-fix audits to confirm data accuracy and no unintended changes.",
+        "summaryLine": "Hands-on SQL querying, troubleshooting and validation for data integrity.",
+        "isTodo": false
+      },
+      {
+        "id": "qa-test-planning",
+        "skill": "QA and test planning",
+        "featuredOnHome": true,
+        "where": "TODO: Add specific product, company or environment where QA and test planning was applied.",
+        "whatIDid": "TODO: Add specific real-world example of test strategy, regression suite, or release verification.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for QA and test planning.",
+        "isTodo": true
+      },
+      {
+        "id": "incident-management",
+        "skill": "Incident management",
+        "featuredOnHome": true,
+        "where": "TODO: Add specific system or production environment where incident management was applied.",
+        "whatIDid": "TODO: Add real example of incident triage, root-cause handling and follow-up validation.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for incident management.",
+        "isTodo": true
+      },
+      {
+        "id": "payments-api-integrations",
+        "skill": "Payments and API integrations",
+        "featuredOnHome": true,
+        "where": "TODO: Add specific payment rail or API integration project.",
+        "whatIDid": "TODO: Add real example of payload validation, webhook troubleshooting or contract sign-off.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for payments and API integrations.",
+        "isTodo": true
+      },
+      {
+        "id": "technical-support",
+        "skill": "Technical support",
+        "featuredOnHome": false,
+        "where": "TODO: Add specific support operation or ticket workflow context.",
+        "whatIDid": "TODO: Add real example of customer escalation investigation or support tooling improvement.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for technical support.",
+        "isTodo": true
+      },
+      {
+        "id": "stakeholder-management",
+        "skill": "Stakeholder management",
+        "featuredOnHome": false,
+        "where": "TODO: Add specific cross-functional team, compliance or partner stakeholder context.",
+        "whatIDid": "TODO: Add real example of alignment across engineering, legal/compliance or retail operations.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for stakeholder management.",
+        "isTodo": true
+      },
+      {
+        "id": "agile-delivery",
+        "skill": "Agile delivery",
+        "featuredOnHome": false,
+        "where": "TODO: Add specific sprint, backlog or release delivery context.",
+        "whatIDid": "TODO: Add real example of backlog prioritization, dependency management or delivery cadence.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for Agile delivery.",
+        "isTodo": true
+      },
+      {
+        "id": "ai-product-building",
+        "skill": "AI product building",
+        "featuredOnHome": false,
+        "where": "TODO: Add specific AI product built (such as SupportSwarm, FBR Agent or JPilot).",
+        "whatIDid": "TODO: Add real example of agent workflow design, evaluation or human-in-the-loop control.",
+        "summaryLine": "TODO: Add one-line verified outcome summary for AI product building.",
+        "isTodo": true
       }
     ]
   },
@@ -995,116 +1145,6 @@
         "details": [
           "End-to-end ownership from problem discovery to post-launch optimization",
           "Built AI products with explicit human approval guardrails"
-        ]
-      }
-    ],
-    "toolboxEyebrow": "FULL TOOLBOX",
-    "toolboxHeading": "Product, Technical, FinTech and AI Toolbox",
-    "toolboxSubtitle": "Tools, frameworks and practices applied across discovery, technical architecture, payments, QA, delivery and AI product building.",
-    "toolbox": [
-      {
-        "id": "pm",
-        "category": "Product Management",
-        "tagline": "Strategy, Discovery, Roadmaps and Lifecycle",
-        "skills": [
-          "Jira", "Confluence", "Trello", "Figma", "Product Roadmapping", "Product Strategy",
-          "Product Discovery", "Product Requirements", "PRDs", "User Stories", "Acceptance Criteria",
-          "Backlog Management", "Prioritization", "Sprint Planning", "Agile", "Scrum", "Kanban",
-          "Stakeholder Management", "Release Planning", "MVP Planning", "Product Lifecycle Management",
-          "A/B Testing", "User Journey Mapping", "Feature Prioritization", "Cross-functional Leadership"
-        ]
-      },
-      {
-        "id": "analytics",
-        "category": "Product Analytics",
-        "tagline": "Funnels, Telemetry and Data-Driven Decisions",
-        "skills": [
-          "Mixpanel", "CleverTap", "Segment", "Python", "Funnel Analysis", "Conversion Analysis",
-          "Retention Analysis", "Product Metrics", "KPI Tracking", "User Behaviour Analysis",
-          "Event Tracking", "Root Cause Analysis", "Data-driven Decision Making"
-        ]
-      },
-      {
-        "id": "technical",
-        "category": "Technical Product",
-        "tagline": "APIs, Integrations and Systems Architecture",
-        "skills": [
-          "Postman", "REST APIs", "Webhooks", "SDKs", "SQL", "API Integrations",
-          "Third-party Integrations", "System Integrations", "JSON", "API Testing",
-          "Client-Server Architecture", "Technical Requirements", "Integration Testing", "Technical Documentation"
-        ]
-      },
-      {
-        "id": "qa",
-        "category": "Quality Assurance",
-        "tagline": "Test Strategy, Defect Lifecycle and UAT",
-        "skills": [
-          "Functional Testing", "Regression Testing", "Integration Testing", "API Testing", "UAT",
-          "Smoke Testing", "Sanity Testing", "End-to-End Testing", "Test Planning", "Test Strategy",
-          "Test Cases", "Bug Lifecycle Management", "Release Validation", "Production Verification",
-          "Risk-based Testing", "Quality Management", "Defect Analysis"
-        ]
-      },
-      {
-        "id": "payments",
-        "category": "Payments and FinTech",
-        "tagline": "Gateways, Wallets, KYC and Split Orchestration",
-        "skills": [
-          "Adyen", "MangoPay", "Plaid", "Tabby", "Apple Pay", "Etisalat Payment Gateway",
-          "UTAP (POS)", "Careem Pay", "DocuSign", "Payment Integrations",
-          "Digital Wallets", "Split Payments", "KYC", "AML", "SCA", "Payment Flows",
-          "Transaction Lifecycle", "FinTech Product Operations", "Onfido"
-        ]
-      },
-      {
-        "id": "ai",
-        "category": "AI and AI Product Development",
-        "tagline": "Multi-Agent Systems, Prompt Engineering and Human Control",
-        "skills": [
-          "ChatGPT", "Claude", "Gemini", "Perplexity", "ChatPRD", "Figma AI",
-          "Multi-Agent Workflows", "AI Product Development", "AI-assisted Prototyping",
-          "Prompt Engineering", "Human-in-the-Loop Design", "AI Feature Design",
-          "AI Product Discovery", "AI Testing", "AI Workflow Automation"
-        ]
-      },
-      {
-        "id": "delivery",
-        "category": "Product Delivery and Operations",
-        "tagline": "Execution, Sprints, Releases and Incident Ops",
-        "skills": [
-          "Project Management", "Technical Project Management", "Sprint Management", "Release Management",
-          "Wrike", "Cross-functional Team Leadership", "Stakeholder Communication", "Requirements Management",
-          "Risk Management", "Dependency Management", "Incident Management", "Technical Support Operations",
-          "Product Operations", "Delivery Management", "Post-launch Support", "Process Improvement"
-        ]
-      },
-      {
-        "id": "observability",
-        "category": "Observability and Production",
-        "tagline": "Telemetry, Logging and Issue Investigation",
-        "skills": [
-          "New Relic", "Mezmo", "Firebase Crashlytics", "Application Monitoring", "Production Monitoring", "Log Analysis",
-          "Incident Analysis", "Root Cause Analysis", "Production Issue Investigation",
-          "Performance Monitoring", "Release Monitoring"
-        ]
-      },
-      {
-        "id": "ux",
-        "category": "UX and Product Design",
-        "tagline": "Wireframes, Usability and User Experience",
-        "skills": [
-          "Figma", "Adobe XD", "Adobe Illustrator", "Wireframing", "User Flows",
-          "User Journey Mapping", "UX Review", "Usability Testing", "Product Prototyping"
-        ]
-      },
-      {
-        "id": "documentation",
-        "category": "Documentation",
-        "tagline": "PRDs, Specs, User Stories and Release Notes",
-        "skills": [
-          "PRDs", "Product Requirements", "Functional Requirements", "Technical Documentation",
-          "Confluence Documentation", "User Stories", "Acceptance Criteria", "Process Documentation",
-          "Release Notes", "Product Flows", "API Documentation"
         ]
       }
     ],
@@ -1326,22 +1366,12 @@
   "contact": {
     "eyebrow": "LET'S CONNECT",
     "heading": "Open to Global Remote Product Roles",
-    "subheading": "Looking for Product Manager, Technical Product Manager and AI Product opportunities where customer problems, data and complex systems intersect.",
-    "roleLabel": "Product Manager",
+    "subheading": "Looking for Product Manager, Project and Delivery Manager, QA Manager and Technical Support Manager roles where customer problems, data and complex systems intersect.",
+    "roleLabel": "Product, Delivery, QA and Technical Support",
     "domainsLabel": "FinTech | SaaS | Marketplaces | AI Products",
     "location": "Pakistan | Open to global remote roles",
     "email": "sannayamughal9@gmail.com",
-    "availabilityNote": "Available for remote product roles across UK, Europe, Middle East and North America.",
-    "resumeBlock": {
-      "eyebrow": "RESUME",
-      "heading": "Download Resume",
-      "description": "Preview and save as PDF for Product Manager or Technical Product Manager roles.",
-      "pmTitle": "Product Manager Resume",
-      "pmSubtitle": "FinTech, Marketplaces, SaaS and AI Products",
-      "technicalTitle": "Technical PM Resume",
-      "technicalSubtitle": "APIs, SDKs, Payment Flows and QA Rigour",
-      "executiveSummary": "Product Manager with 7+ years across FinTech, marketplaces, SaaS and PropTech. Cut order cancellations by 33% at elGrocer by Smiles, delivered Smiles super-app and split-tender payment integrations, managed regulated UK property investment workflows at Bayuti (Onfido, MangoPay, Plaid), and build AI products end to end."
-    }
+    "availabilityNote": "Available for global remote roles across UK, Europe, Middle East and North America."
   },
   "footer": {
     "roleSummary": "Product Manager | FinTech, Marketplaces, SaaS and AI",

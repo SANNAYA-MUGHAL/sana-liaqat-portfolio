@@ -5,7 +5,7 @@ import { Footer } from '@/components/Footer';
 import { AboutPhilosophy } from '@/components/AboutPhilosophy';
 import { CapabilitiesSection } from '@/components/CapabilitiesSection';
 import { CareerJourney } from '@/components/CareerJourney';
-import { Toolbox } from '@/components/Toolbox';
+import { SkillsWithProofSection } from '@/components/SkillsWithProofSection';
 import { FinTechEcosystem } from '@/components/FinTechEcosystem';
 import { ProductEcosystem } from '@/components/ProductEcosystem';
 import { BeyondProductSection } from '@/components/BeyondProductSection';
@@ -50,8 +50,8 @@ export default function AboutPage() {
         {/* Career Journey */}
         <CareerJourney />
 
-        {/* Full Toolbox */}
-        <Toolbox />
+        {/* Skills With Proof (Remaining cards on About, toggleable to all 8) */}
+        <SkillsWithProofSection mode="about" />
 
         {/* Bayuti Regulated FinTech Pipeline */}
         <FinTechEcosystem />
