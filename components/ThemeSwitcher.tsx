@@ -4,9 +4,9 @@ import React from 'react';
 import { useTheme, type ThemeId } from './ThemeProvider';
 
 const THEMES: { id: ThemeId; label: string; dotColor: string }[] = [
-  { id: 'indigo', label: 'Indigo', dotColor: '#5B4BD5' },
+  { id: 'sapphire', label: 'Sapphire', dotColor: '#1D4ED8' },
   { id: 'emerald', label: 'Emerald Green', dotColor: '#047857' },
-  { id: 'dark', label: 'Dark Slate', dotColor: '#0B1120' },
+  { id: 'navy', label: 'Ocean Navy', dotColor: '#0F172A' },
 ];
 
 export const ThemeSwitcher: React.FC = () => {

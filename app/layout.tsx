@@ -4,7 +4,7 @@ import { ThemeProvider } from '@/components/ThemeProvider';
 import './globals.css';
 
 export const viewport: Viewport = {
-  themeColor: '#F7F8FC',
+  themeColor: '#F8FAFC',
   width: 'device-width',
   initialScale: 1,
 };
@@ -48,7 +48,7 @@ export default function RootLayout({
   };
 
   return (
-    <html lang="en" data-theme="indigo" className="scroll-smooth">
+    <html lang="en" data-theme="sapphire" className="scroll-smooth">
       <head>
         <script
           type="application/ld+json"

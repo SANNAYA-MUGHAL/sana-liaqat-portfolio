@@ -2,7 +2,7 @@
 
 import React, { createContext, useContext, useEffect, useState } from 'react';
 
-export type ThemeId = 'indigo' | 'emerald' | 'dark';
+export type ThemeId = 'sapphire' | 'emerald' | 'navy';
 
 interface ThemeContextValue {
   theme: ThemeId;
@@ -10,26 +10,26 @@ interface ThemeContextValue {
 }
 
 const ThemeContext = createContext<ThemeContextValue>({
-  theme: 'indigo',
+  theme: 'sapphire',
   setTheme: () => {},
 });
 
 export const useTheme = () => useContext(ThemeContext);
 
 export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
-  const [theme, setThemeState] = useState<ThemeId>('indigo');
+  const [theme, setThemeState] = useState<ThemeId>('sapphire');
 
   useEffect(() => {
     try {
       const saved = window.localStorage.getItem('portfolio-theme') as ThemeId | null;
-      if (saved === 'indigo' || saved === 'emerald' || saved === 'dark') {
+      if (saved === 'sapphire' || saved === 'emerald' || saved === 'navy') {
         setThemeState(saved);
         document.documentElement.setAttribute('data-theme', saved);
       } else {
-        document.documentElement.setAttribute('data-theme', 'indigo');
+        document.documentElement.setAttribute('data-theme', 'sapphire');
       }
     } catch {
-      document.documentElement.setAttribute('data-theme', 'indigo');
+      document.documentElement.setAttribute('data-theme', 'sapphire');
     }
   }, []);
 
